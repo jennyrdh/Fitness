@@ -10,19 +10,19 @@
   "preferred_start_date": "2026-11-30",
   "current_week": 1,
   "current_day": "monday",
-  "last_completed_date": null,
+  "last_completed_date": "2026-11-28",
   "schedule": {
     "monday": {
       "id": "lower_quad",
-      "name": "Lower Body — Quad-Focused Strength"
+      "name": "Lower Body \u2014 Quad-Focused Strength"
     },
     "tuesday": {
       "id": "upper_push",
-      "name": "Upper Body — Push, Shoulders & Arms"
+      "name": "Upper Body \u2014 Push, Shoulders & Arms"
     },
     "wednesday": {
       "id": "lower_posterior",
-      "name": "Lower Body — Posterior Chain / Glutes & Hamstrings"
+      "name": "Lower Body \u2014 Posterior Chain / Glutes & Hamstrings"
     },
     "thursday": {
       "id": "back_pull",
@@ -30,7 +30,7 @@
     },
     "friday": {
       "id": "lower_full_core",
-      "name": "Lower Body — Full Lower & Core"
+      "name": "Lower Body \u2014 Full Lower & Core"
     },
     "saturday": {
       "id": "optional_cardio",
@@ -48,15 +48,15 @@
       "reps": 10,
       "rpe": null,
       "unit": "lb",
-      "notes": "Establish in Week 1 Monday primary. Note if swapped to goblet, hack, or safety-bar squat. Imported from TrainHeroic: Back Squat on 2025-05-29 (0x12, 95x10). Last logged 2025-05-29 — treat as a starting reference, not a current max. Re-establish in Week 1.",
+      "notes": "Establish in Week 1 Monday primary. Note if swapped to goblet, hack, or safety-bar squat. Imported from TrainHeroic: Back Squat on 2025-05-29 (0x12, 95x10). Last logged 2025-05-29 \u2014 treat as a starting reference, not a current max. Re-establish in Week 1.",
       "source_exercise": "Back Squat",
       "source_date": "2025-05-29",
-      "source_workout": "Lower 2: Green legs & ham 🥚",
+      "source_workout": "Lower 2: Green legs & ham \ud83e\udd5a",
       "source_sets": "0x12, 95x10",
       "selection": "latest",
       "best_set": {
         "date": "2025-05-29",
-        "workout": "Lower 2: Green legs & ham 🥚",
+        "workout": "Lower 2: Green legs & ham \ud83e\udd5a",
         "exercise": "Back Squat",
         "weight_lb": 95,
         "reps": 10,
@@ -82,7 +82,7 @@
       "notes": "Monday accessory. Machine load as written on the stack or sled. Imported from TrainHeroic: Leg Press (glutes) on 2026-11-19 (180x15, 320x10, 320x12). Used this session instead of the lighter 2026-11-26 log (90x12, 90x12).",
       "source_exercise": "Leg Press (glutes)",
       "source_date": "2026-11-19",
-      "source_workout": "Lower 2: Hot off the leg press 📰",
+      "source_workout": "Lower 2: Hot off the leg press \ud83d\udcf0",
       "source_sets": "180x15, 320x10, 320x12",
       "selection": "skipped_light_recent",
       "more_recent_lighter_session": {
@@ -92,7 +92,7 @@
       },
       "best_set": {
         "date": "2026-11-19",
-        "workout": "Lower 2: Hot off the leg press 📰",
+        "workout": "Lower 2: Hot off the leg press \ud83d\udcf0",
         "exercise": "Leg Press (glutes)",
         "weight_lb": 320,
         "reps": 12,
@@ -127,12 +127,12 @@
       "notes": "Monday accessory. Imported from TrainHeroic: Leg Extensions on 2026-11-23 (115x8, 115x8).",
       "source_exercise": "Leg Extensions",
       "source_date": "2026-11-23",
-      "source_workout": "Lower 1: No free lunge 💵",
+      "source_workout": "Lower 1: No free lunge \ud83d\udcb5",
       "source_sets": "115x8, 115x8",
       "selection": "latest",
       "best_set": {
         "date": "2025-09-22",
-        "workout": "Lower 1: Times New Roman(ian) ✏️",
+        "workout": "Lower 1: Times New Roman(ian)\u00a0\u270f\ufe0f",
         "exercise": "Leg Extensions",
         "weight_lb": 170,
         "reps": 9,
@@ -149,12 +149,12 @@
       "notes": "Used Monday (lighter) and Wednesday (main hamstring accessory). Note seated vs lying. Imported from TrainHeroic: SL Seated Ham Curl on 2026-11-26 (25x8, 40x5, 45x5).",
       "source_exercise": "SL Seated Ham Curl",
       "source_date": "2026-11-26",
-      "source_workout": "Lower 2: Hot off the leg press 📰",
+      "source_workout": "Lower 2: Hot off the leg press \ud83d\udcf0",
       "source_sets": "25x8, 40x5, 45x5",
       "selection": "latest",
       "best_set": {
         "date": "2026-11-26",
-        "workout": "Lower 2: Hot off the leg press 📰",
+        "workout": "Lower 2: Hot off the leg press \ud83d\udcf0",
         "exercise": "SL Seated Ham Curl",
         "weight_lb": 45,
         "reps": 5,
@@ -163,7 +163,7 @@
       },
       "all_time_best": {
         "date": "2025-05-01",
-        "workout": "Lower 2: Green legs & ham 🥚",
+        "workout": "Lower 2: Green legs & ham \ud83e\udd5a",
         "exercise": "SL Seated Ham Curl",
         "weight_lb": 80,
         "reps": 7,
@@ -196,12 +196,12 @@
       "notes": "Monday finisher. Imported from TrainHeroic: Standing Calf Raise Machine on 2026-11-23 (150x15, 0x25).",
       "source_exercise": "Standing Calf Raise Machine",
       "source_date": "2026-11-23",
-      "source_workout": "Lower 1: No free lunge 💵",
+      "source_workout": "Lower 1: No free lunge \ud83d\udcb5",
       "source_sets": "150x15, 0x25",
       "selection": "latest",
       "best_set": {
         "date": "2026-11-16",
-        "workout": "Lower 1: No free lunge 💵",
+        "workout": "Lower 1: No free lunge \ud83d\udcb5",
         "exercise": "Standing Calf Raise Machine",
         "weight_lb": 180,
         "reps": 21,
@@ -224,15 +224,15 @@
       "reps": 5,
       "rpe": null,
       "unit": "lb",
-      "notes": "Establish in Week 1 Tuesday primary. Imported from TrainHeroic: Flat BB Press on 2025-04-29 (65x5, 65x5). Last logged 2025-04-29 — treat as a starting reference, not a current max. Re-establish in Week 1.",
+      "notes": "Establish in Week 1 Tuesday primary. Imported from TrainHeroic: Flat BB Press on 2025-04-29 (65x5, 65x5). Last logged 2025-04-29 \u2014 treat as a starting reference, not a current max. Re-establish in Week 1.",
       "source_exercise": "Flat BB Press",
       "source_date": "2025-04-29",
-      "source_workout": "Upper 1: Benchmark Twain 📚",
+      "source_workout": "Upper 1: Benchmark Twain \ud83d\udcda",
       "source_sets": "65x5, 65x5",
       "selection": "latest",
       "best_set": {
         "date": "2025-04-22",
-        "workout": "Upper 1: Benchmark Twain 📚",
+        "workout": "Upper 1: Benchmark Twain \ud83d\udcda",
         "exercise": "Flat BB Press",
         "weight_lb": 65,
         "reps": 9,
@@ -262,15 +262,15 @@
       "reps": 5,
       "rpe": null,
       "unit": "lb",
-      "notes": "Tuesday secondary. Note DB vs barbell, and if DB, load per hand. Imported from TrainHeroic: Barbell Overhead Press on 2026-09-18 (65x5, 65x4).",
+      "notes": "Tuesday secondary. Note DB vs barbell, and if DB, load per hand. Barbell working weight remains Barbell Overhead Press 65x5 (2026-09-18). Latest related session on 2026-11-28: DB Shoulder Press 25x12, 25x12 (per dumbbell).",
       "source_exercise": "Barbell Overhead Press",
       "source_date": "2026-09-18",
-      "source_workout": "Upper 2: Sup Dog 👋🏽",
+      "source_workout": "Upper 2: Sup Dog\u00a0\ud83d\udc4b\ud83c\udffd",
       "source_sets": "65x5, 65x4",
       "selection": "latest",
       "best_set": {
         "date": "2026-09-11",
-        "workout": "Upper 2: Sup Dog 👋🏽",
+        "workout": "Upper 2: Sup Dog\u00a0\ud83d\udc4b\ud83c\udffd",
         "exercise": "Barbell Overhead Press",
         "weight_lb": 65,
         "reps": 7,
@@ -278,6 +278,14 @@
         "e1rm_lb": 80.2
       },
       "related_lifts": [
+        {
+          "exercise": "DB Shoulder Press",
+          "date": "2026-11-28",
+          "weight_lb": 25,
+          "reps": 12,
+          "sets": "25x12, 25x12",
+          "notes": "Load per dumbbell. Stay at 25s until 15 reps. Not used to replace the barbell 65x5 working weight."
+        },
         {
           "exercise": "Shoulder press machine",
           "date": "2026-11-20",
@@ -296,12 +304,12 @@
       "notes": "Tuesday accessory. Load per dumbbell if applicable. Imported from TrainHeroic: Incline DB Press (60 degree) on 2026-11-24 (30x10, 30x12).",
       "source_exercise": "Incline DB Press (60 degree)",
       "source_date": "2026-11-24",
-      "source_workout": "Upper 1: Delta force 🪖",
+      "source_workout": "Upper 1: Delta force \ud83e\ude96",
       "source_sets": "30x10, 30x12",
       "selection": "latest",
       "best_set": {
         "date": "2026-09-01",
-        "workout": "Upper 1: Lazy Susan 🤷🏻‍♀️",
+        "workout": "Upper 1: Lazy Susan\u00a0\ud83e\udd37\ud83c\udffb\u200d\u2640\ufe0f",
         "exercise": "Incline DB Press (60 degree)",
         "weight_lb": 35,
         "reps": 9,
@@ -320,19 +328,19 @@
     },
     "lateral_raise": {
       "name": "Dumbbell Lateral Raise",
-      "weight_lb": 10,
+      "weight_lb": 12.5,
       "reps": 12,
       "rpe": null,
       "unit": "lb",
-      "notes": "Tuesday accessory. Load per dumbbell. Imported from TrainHeroic: SA behind the back lateral raise on 2026-11-20 (10x10, 10x12).",
-      "source_exercise": "SA behind the back lateral raise",
-      "source_date": "2026-11-20",
-      "source_workout": "Upper 2: 🔨 Hammer time",
-      "source_sets": "10x10, 10x12",
+      "notes": "Tuesday accessory. Load per dumbbell. Updated from 2026-11-28 Lying Lateral Raise (10x12, 10x15, 12.5x12). Stay at 12.5 lb until 15 clean reps. Prior TrainHeroic baseline was SA behind the back lateral raise on 2026-11-20 (10x10, 10x12). All-time best remains 22.5x8 on 2026-08-18.",
+      "source_exercise": "Lying Lateral Raise",
+      "source_date": "2026-11-28",
+      "source_workout": "Saturday preview \u2014 lifting + cardio",
+      "source_sets": "10x12, 10x15, 12.5x12",
       "selection": "latest",
       "best_set": {
         "date": "2026-08-18",
-        "workout": "Upper 1: Lazy Susan 🤷🏻‍♀️",
+        "workout": "Upper 1: Lazy Susan \ud83e\udd37\ud83c\udffb\u200d\u2640\ufe0f",
         "exercise": "SA behind the back lateral raise",
         "weight_lb": 22.5,
         "reps": 8,
@@ -340,6 +348,13 @@
         "e1rm_lb": 28.5
       },
       "related_lifts": [
+        {
+          "exercise": "SA behind the back lateral raise",
+          "date": "2026-11-20",
+          "weight_lb": 10,
+          "reps": 12,
+          "sets": "10x10, 10x12"
+        },
         {
           "exercise": "SA Cable Y Raise",
           "date": "2026-11-24",
@@ -355,20 +370,21 @@
       "reps": 12,
       "rpe": null,
       "unit": "lb",
-      "notes": "Tuesday accessory. Imported from TrainHeroic: OH Tricep Ext (DB) on 2026-10-02 (30x10, 30x12). Used this session instead of the lighter 2026-10-16 log (12.5x12, 12.5x12).",
+      "notes": "Tuesday accessory. Imported from TrainHeroic: OH Tricep Ext (DB) on 2026-10-02 (30x10, 30x12). A more recent but lighter variation on 2026-11-28 was Lying DB Skull Crusher (10x15, 15x11, 15x12) and was not used to replace this working weight.",
       "source_exercise": "OH Tricep Ext (DB)",
       "source_date": "2026-10-02",
-      "source_workout": "Upper 2: Pull over🚨",
+      "source_workout": "Upper 2: Pull over\ud83d\udea8",
       "source_sets": "30x10, 30x12",
       "selection": "skipped_light_recent",
       "more_recent_lighter_session": {
-        "date": "2026-10-16",
-        "sets": "12.5x12, 12.5x12",
-        "exercise": "OH Tricep Ext (DB)"
+        "date": "2026-11-28",
+        "sets": "10x15, 15x11, 15x12",
+        "exercise": "Lying DB Skull Crusher",
+        "notes": "Load per dumbbell. Stay at 15 lb until 15 reps. Not used to replace the 30x12 OH Tricep Ext working weight."
       },
       "best_set": {
         "date": "2026-06-26",
-        "workout": "Upper 2: Raise hell 👹",
+        "workout": "Upper 2: Raise hell \ud83d\udc79",
         "exercise": "OH Tricep Ext (DB)",
         "weight_lb": 42.5,
         "reps": 8,
@@ -382,21 +398,31 @@
       "reps": 9,
       "rpe": null,
       "unit": "lb",
-      "notes": "Tuesday finisher. Imported from TrainHeroic: Tricep Pushdown on 2026-11-24 (27.5x15, 31x9).",
+      "notes": "Tuesday finisher. Working weight remains two-hand Tricep Pushdown 31x9 (2026-11-24). Latest related session on 2026-11-28: Single-Arm Tricep Pushdown 9x10, 9x12 (per arm).",
       "source_exercise": "Tricep Pushdown",
       "source_date": "2026-11-24",
-      "source_workout": "Upper 1: Delta force 🪖",
+      "source_workout": "Upper 1: Delta force \ud83e\ude96",
       "source_sets": "27.5x15, 31x9",
       "selection": "latest",
       "best_set": {
         "date": "2025-12-09",
-        "workout": "Upper 1:  Crotch and learn 👖",
+        "workout": "Upper 1:\u00a0 Crotch and learn \ud83d\udc56",
         "exercise": "Tricep Pushdown",
         "weight_lb": 42.5,
         "reps": 8,
         "scheme": "42.5x8, 35x7, 30x8",
         "e1rm_lb": 53.8
-      }
+      },
+      "related_lifts": [
+        {
+          "exercise": "Single-Arm Tricep Pushdown",
+          "date": "2026-11-28",
+          "weight_lb": 9,
+          "reps": 12,
+          "sets": "9x10, 9x12",
+          "notes": "Load is per arm, not comparable to the two-hand 31x9 stack. Stay at 9 lb until 12\u201315 reps are consistent."
+        }
+      ]
     },
     "romanian_deadlift": {
       "name": "Romanian Deadlift",
@@ -407,12 +433,12 @@
       "notes": "Establish in Week 1 Wednesday primary. Note if swapped to trap-bar RDL or deadlift. Imported from TrainHeroic: RDL (Romanian Deadlift) on 2026-11-23 (115x8, 135x6, 35x30).",
       "source_exercise": "RDL (Romanian Deadlift)",
       "source_date": "2026-11-23",
-      "source_workout": "Lower 1: No free lunge 💵",
+      "source_workout": "Lower 1: No free lunge \ud83d\udcb5",
       "source_sets": "115x8, 135x6, 35x30",
       "selection": "latest",
       "best_set": {
         "date": "2026-04-06",
-        "workout": "Lower 1: Lungebob Squarepants 🧽",
+        "workout": "Lower 1: Lungebob Squarepants \ud83e\uddfd",
         "exercise": "RDL (Romanian Deadlift)",
         "weight_lb": 165,
         "reps": 5,
@@ -429,12 +455,12 @@
       "notes": "Wednesday secondary. Imported from TrainHeroic: BB Hip Thrust on 2026-11-26 (180x30, 180x30, 270x10).",
       "source_exercise": "BB Hip Thrust",
       "source_date": "2026-11-26",
-      "source_workout": "Lower 2: Hot off the leg press 📰",
+      "source_workout": "Lower 2: Hot off the leg press \ud83d\udcf0",
       "source_sets": "180x30, 180x30, 270x10",
       "selection": "latest",
       "best_set": {
         "date": "2026-11-26",
-        "workout": "Lower 2: Hot off the leg press 📰",
+        "workout": "Lower 2: Hot off the leg press \ud83d\udcf0",
         "exercise": "BB Hip Thrust",
         "weight_lb": 270,
         "reps": 10,
@@ -460,12 +486,12 @@
       "notes": "Wednesday accessory. Load per side, and which variation. Imported from TrainHeroic: FFE Reverse Lunge on 2026-11-23 (45x12, 65x12).",
       "source_exercise": "FFE Reverse Lunge",
       "source_date": "2026-11-23",
-      "source_workout": "Lower 1: No free lunge 💵",
+      "source_workout": "Lower 1: No free lunge \ud83d\udcb5",
       "source_sets": "45x12, 65x12",
       "selection": "latest",
       "best_set": {
         "date": "2026-03-16",
-        "workout": "Lower 1: Lungebob Squarepants 🧽",
+        "workout": "Lower 1: Lungebob Squarepants \ud83e\uddfd",
         "exercise": "FFE Reverse Lunge",
         "weight_lb": 85,
         "reps": 6,
@@ -479,15 +505,15 @@
       "reps": 10,
       "rpe": null,
       "unit": "lb",
-      "notes": "Wednesday accessory and Friday hinge-balance option. Bodyweight or added load. Imported from TrainHeroic: 45 Degree hip extension on 2025-08-25 (140x10, 170x10, 170x10). Last logged 2025-08-25 — treat as a starting reference, not a current max. Re-establish in Week 1.",
+      "notes": "Wednesday accessory and Friday hinge-balance option. Bodyweight or added load. Imported from TrainHeroic: 45 Degree hip extension on 2025-08-25 (140x10, 170x10, 170x10). Last logged 2025-08-25 \u2014 treat as a starting reference, not a current max. Re-establish in Week 1.",
       "source_exercise": "45 Degree hip extension",
       "source_date": "2025-08-25",
-      "source_workout": "Lower 1: Freudian Hip 💭",
+      "source_workout": "Lower 1: Freudian Hip \ud83d\udcad",
       "source_sets": "140x10, 170x10, 170x10",
       "selection": "latest",
       "best_set": {
         "date": "2025-08-18",
-        "workout": "Lower 1: Freudian Hip 💭",
+        "workout": "Lower 1: Freudian Hip \ud83d\udcad",
         "exercise": "45 Degree hip extension",
         "weight_lb": 185,
         "reps": 12,
@@ -497,19 +523,19 @@
     },
     "barbell_or_chest_supported_row": {
       "name": "Barbell or Chest-Supported T-Bar Row",
-      "weight_lb": 70,
-      "reps": 12,
+      "weight_lb": 85,
+      "reps": 10,
       "rpe": null,
       "unit": "lb",
-      "notes": "Establish in Week 1 Thursday primary. Note which variation. Imported from TrainHeroic: Chest supported row machine (Elbows flared) on 2026-11-24 (70x12, 70x12).",
-      "source_exercise": "Chest supported row machine (Elbows flared)",
-      "source_date": "2026-11-24",
-      "source_workout": "Upper 1: Delta force 🪖",
-      "source_sets": "70x12, 70x12",
+      "notes": "Establish in Week 1 Thursday primary. Note which variation. Updated from 2026-11-28 Narrow-Grip Row (70x15, 85x10, 85x10). Prior TrainHeroic baseline was Chest supported row machine (Elbows flared) on 2026-11-24 (70x12, 70x12). All-time best remains 140x10 on 2026-06-02.",
+      "source_exercise": "Narrow-Grip Row",
+      "source_date": "2026-11-28",
+      "source_workout": "Saturday preview \u2014 lifting + cardio",
+      "source_sets": "70x15, 85x10, 85x10",
       "selection": "latest",
       "best_set": {
         "date": "2026-06-02",
-        "workout": "Upper 1:  Adele - EZ on me 🎤",
+        "workout": "Upper 1:\u00a0\u00a0Adele - EZ on me \ud83c\udfa4",
         "exercise": "Chest supported row machine (Elbows flared)",
         "weight_lb": 140,
         "reps": 10,
@@ -517,6 +543,13 @@
         "e1rm_lb": 186.7
       },
       "related_lifts": [
+        {
+          "exercise": "Chest supported row machine (Elbows flared)",
+          "date": "2026-11-24",
+          "weight_lb": 70,
+          "reps": 12,
+          "sets": "70x12, 70x12"
+        },
         {
           "exercise": "Chest Supported DB Row (Elbows flared)",
           "date": "2025-08-22",
@@ -535,12 +568,12 @@
       "notes": "Thursday secondary. Use BW, BW plus added load, or pulldown stack. Note which variation. Imported from TrainHeroic: Close Grip Pulldown on 2026-11-20 (78x10, 85x10).",
       "source_exercise": "Close Grip Pulldown",
       "source_date": "2026-11-20",
-      "source_workout": "Upper 2: 🔨 Hammer time",
+      "source_workout": "Upper 2: \ud83d\udd28 Hammer time",
       "source_sets": "78x10, 85x10",
       "selection": "latest",
       "best_set": {
         "date": "2026-10-23",
-        "workout": "Upper 2: Pull over🚨",
+        "workout": "Upper 2: Pull over\ud83d\udea8",
         "exercise": "Close Grip Pulldown",
         "weight_lb": 85,
         "reps": 10,
@@ -586,15 +619,15 @@
       "reps": 8,
       "rpe": null,
       "unit": "lb",
-      "notes": "Thursday accessory. Load per side. Imported from TrainHeroic: SA DB Row on 2026-01-06 (45x8, 45x8). Last logged 2026-01-06 — treat as a starting reference, not a current max. Re-establish in Week 1.",
+      "notes": "Thursday accessory. Load per side. Imported from TrainHeroic: SA DB Row on 2026-01-06 (45x8, 45x8). Last logged 2026-01-06 \u2014 treat as a starting reference, not a current max. Re-establish in Week 1.",
       "source_exercise": "SA DB Row",
       "source_date": "2026-01-06",
-      "source_workout": "Upper 1:  Crotch and learn 👖",
+      "source_workout": "Upper 1:\u00a0 Crotch and learn \ud83d\udc56",
       "source_sets": "45x8, 45x8",
       "selection": "latest",
       "best_set": {
         "date": "2025-12-23",
-        "workout": "Upper 1:  Crotch and learn 👖",
+        "workout": "Upper 1:\u00a0 Crotch and learn \ud83d\udc56",
         "exercise": "SA DB Row",
         "weight_lb": 45,
         "reps": 8,
@@ -611,12 +644,12 @@
       "notes": "Thursday accessory. Imported from TrainHeroic: DB Pullovers on 2026-10-23 (27.5x9, 27.5x10, 275x10?).",
       "source_exercise": "DB Pullovers",
       "source_date": "2026-10-23",
-      "source_workout": "Upper 2: Pull over🚨",
+      "source_workout": "Upper 2: Pull over\ud83d\udea8",
       "source_sets": "27.5x9, 27.5x10, 275x10?",
       "selection": "latest",
       "best_set": {
         "date": "2026-04-10",
-        "workout": "Upper 2: Ghostclusters 👻",
+        "workout": "Upper 2: Ghostclusters \ud83d\udc7b",
         "exercise": "DB Pullovers",
         "weight_lb": 27.5,
         "reps": 12,
@@ -630,37 +663,54 @@
       "reps": 15,
       "rpe": null,
       "unit": "lb",
-      "notes": "Thursday accessory. Imported from TrainHeroic: Rear Delt Cable Fly (+SA Version) on 2026-10-27 (7.5x12, 7.5x15).",
+      "notes": "Thursday accessory. Working weight remains Rear Delt Cable Fly 7.5x15 (2026-10-27) because pec-deck and dumbbell loads are not interchangeable with the cable stack. Latest related sessions on 2026-11-28: Rear Delt Pec Deck 40x12, 40x15, 45x18 (next: 50 lb); Bent-Over DB Rear Delt Raise 10x20, 10x15 (next: 12.5 lb).",
       "source_exercise": "Rear Delt Cable Fly (+SA Version)",
       "source_date": "2026-10-27",
-      "source_workout": "Upper 1: Delta force 🪖",
+      "source_workout": "Upper 1: Delta force \ud83e\ude96",
       "source_sets": "7.5x12, 7.5x15",
       "selection": "latest",
       "best_set": {
         "date": "2026-10-13",
-        "workout": "Upper 1: Delta force 🪖",
+        "workout": "Upper 1: Delta force \ud83e\ude96",
         "exercise": "Rear Delt Cable Fly (+SA Version)",
         "weight_lb": 40,
         "reps": 12,
         "scheme": "40x12, 40x7, 40x12",
         "e1rm_lb": 56.0
-      }
+      },
+      "related_lifts": [
+        {
+          "exercise": "Rear Delt Pec Deck",
+          "date": "2026-11-28",
+          "weight_lb": 45,
+          "reps": 18,
+          "sets": "40x12, 40x15, 45x18"
+        },
+        {
+          "exercise": "Bent-Over DB Rear Delt Raise",
+          "date": "2026-11-28",
+          "weight_lb": 10,
+          "reps": 15,
+          "sets": "10x20, 10x15",
+          "notes": "Load per dumbbell. Next time try 12.5 lb."
+        }
+      ]
     },
     "ez_bar_or_db_curl": {
       "name": "EZ-Bar, Dumbbell, or Hammer Curl",
-      "weight_lb": 15,
-      "reps": 9,
+      "weight_lb": 17.5,
+      "reps": 15,
       "rpe": null,
       "unit": "lb",
-      "notes": "Thursday accessory. Imported from TrainHeroic: Incline DB Curls on 2026-11-24 (12.5x13, 15x9, 15x8).",
-      "source_exercise": "Incline DB Curls",
-      "source_date": "2026-11-24",
-      "source_workout": "Upper 1: Delta force 🪖",
-      "source_sets": "12.5x13, 15x9, 15x8",
+      "notes": "Thursday accessory. Load per dumbbell. Updated from 2026-11-28 DB Hammer Curl (10x30, 17.5x15). Next time try 20 lb for 10\u201312 reps. Prior TrainHeroic baseline was Incline DB Curls on 2026-11-24 (12.5x13, 15x9, 15x8).",
+      "source_exercise": "DB Hammer Curl",
+      "source_date": "2026-11-28",
+      "source_workout": "Saturday preview \u2014 lifting + cardio",
+      "source_sets": "10x30, 17.5x15",
       "selection": "latest",
       "best_set": {
         "date": "2026-11-10",
-        "workout": "Upper 1: Delta force 🪖",
+        "workout": "Upper 1: Delta force \ud83e\ude96",
         "exercise": "Incline DB Curls",
         "weight_lb": 24,
         "reps": 15,
@@ -668,6 +718,13 @@
         "e1rm_lb": 36.0
       },
       "related_lifts": [
+        {
+          "exercise": "Incline DB Curls",
+          "date": "2026-11-24",
+          "weight_lb": 15,
+          "reps": 9,
+          "sets": "12.5x13, 15x9, 15x8"
+        },
         {
           "exercise": "Cable curls",
           "date": "2026-10-20",
@@ -687,24 +744,33 @@
     "front_squat": {
       "name": "Front Squat or Goblet Squat",
       "weight_lb": 45,
-      "reps": 12,
+      "reps": 20,
       "rpe": null,
       "unit": "lb",
-      "notes": "Establish in Week 1 Friday primary. Note front squat vs goblet or safety-bar swap. Imported from TrainHeroic: Goblet Squat on 2026-08-31 (30x15, 45x12, 30x12).",
-      "source_exercise": "Goblet Squat",
-      "source_date": "2026-08-31",
-      "source_workout": "Lower 1: Bread n' Butter 🍞🧈",
-      "source_sets": "30x15, 45x12, 30x12",
+      "notes": "Establish in Week 1 Friday primary. Note front squat vs goblet or safety-bar swap. Updated from 2026-11-28 Heels-Elevated Squats (BW x20, BW x20, BW x25, 45 lb DB x20). 45x20 is a rep PR at 45 lb versus the prior goblet working set of 45x12 on 2026-08-31. All-time goblet best remains 50x12 on 2026-05-28.",
+      "source_exercise": "Heels-Elevated DB Squat",
+      "source_date": "2026-11-28",
+      "source_workout": "Saturday preview \u2014 lifting + cardio",
+      "source_sets": "BWx20, BWx20, BWx25, 45x20",
       "selection": "latest",
       "best_set": {
         "date": "2026-05-28",
-        "workout": "Lower 2: Cluster f*ck 🤬",
+        "workout": "Lower 2:\u00a0Cluster f*ck \ud83e\udd2c",
         "exercise": "Goblet Squat",
         "weight_lb": 50,
         "reps": 12,
         "scheme": "50x12, 50x12",
         "e1rm_lb": 70.0
-      }
+      },
+      "related_lifts": [
+        {
+          "exercise": "Goblet Squat",
+          "date": "2026-08-31",
+          "weight_lb": 45,
+          "reps": 12,
+          "sets": "30x15, 45x12, 30x12"
+        }
+      ]
     },
     "bulgarian_split_squat": {
       "name": "Bulgarian Split Squat",
@@ -715,12 +781,12 @@
       "notes": "Friday secondary. Load per hand or total, and which hold. Imported from TrainHeroic: Bulgarian Split Squat on 2026-09-28 (0x10, 35x12).",
       "source_exercise": "Bulgarian Split Squat",
       "source_date": "2026-09-28",
-      "source_workout": "Lower 1: No free lunge 💵",
+      "source_workout": "Lower 1: No free lunge \ud83d\udcb5",
       "source_sets": "0x10, 35x12",
       "selection": "latest",
       "best_set": {
         "date": "2026-04-20",
-        "workout": "Lower 1: Lungebob Squarepants 🧽",
+        "workout": "Lower 1: Lungebob Squarepants \ud83e\uddfd",
         "exercise": "Bulgarian Split Squat",
         "weight_lb": 65,
         "reps": 5,
@@ -737,12 +803,12 @@
       "notes": "Friday hinge-balance accessory. Load per side if unilateral. Imported from TrainHeroic: Single Leg RDL on 2026-09-03 (30x8, 35x8).",
       "source_exercise": "Single Leg RDL",
       "source_date": "2026-09-03",
-      "source_workout": "Lower 2: A Bridge Too Far 🌉",
+      "source_workout": "Lower 2: A Bridge Too Far\u00a0\ud83c\udf09",
       "source_sets": "30x8, 35x8",
       "selection": "latest",
       "best_set": {
         "date": "2026-09-03",
-        "workout": "Lower 2: A Bridge Too Far 🌉",
+        "workout": "Lower 2: A Bridge Too Far\u00a0\ud83c\udf09",
         "exercise": "Single Leg RDL",
         "weight_lb": 35,
         "reps": 8,
@@ -756,7 +822,7 @@
       "reps": null,
       "rpe": null,
       "unit": "lb",
-      "notes": "Friday accessory. No direct history for this exact lift. Closest recent TrainHeroic variation: Calf Raise (leg press) on 2026-11-26 (45x20, 140x20, 160x22). Do not convert this into a working weight — establish in Week 1.",
+      "notes": "Friday accessory. No direct history for this exact lift. Closest recent TrainHeroic variation: Calf Raise (leg press) on 2026-11-26 (45x20, 140x20, 160x22). Do not convert this into a working weight \u2014 establish in Week 1.",
       "related_lifts": [
         {
           "exercise": "Calf Raise (leg press)",
@@ -799,7 +865,7 @@
       "weight_lb": 65,
       "reps": 9,
       "date": "2025-04-22",
-      "workout": "Upper 1: Benchmark Twain 📚",
+      "workout": "Upper 1: Benchmark Twain \ud83d\udcda",
       "e1rm_lb": 84.5,
       "source_sets": "45x10, 65x9, 65x6",
       "source": "trainheroic_import"
@@ -810,7 +876,7 @@
       "weight_lb": 80,
       "reps": 7,
       "date": "2025-05-01",
-      "workout": "Lower 2: Green legs & ham 🥚",
+      "workout": "Lower 2: Green legs & ham \ud83e\udd5a",
       "e1rm_lb": 98.7,
       "source_sets": "45x15, 80x7",
       "source": "trainheroic_import",
@@ -822,7 +888,7 @@
       "weight_lb": 95,
       "reps": 10,
       "date": "2025-05-29",
-      "workout": "Lower 2: Green legs & ham 🥚",
+      "workout": "Lower 2: Green legs & ham \ud83e\udd5a",
       "e1rm_lb": 126.7,
       "source_sets": "0x12, 95x10",
       "source": "trainheroic_import"
@@ -833,7 +899,7 @@
       "weight_lb": 0,
       "reps": 8,
       "date": "2025-05-30",
-      "workout": "Upper 2: Rowmeo and Juliet ❤️",
+      "workout": "Upper 2: Rowmeo and Juliet \u2764\ufe0f",
       "e1rm_lb": null,
       "source_sets": "0x8, 0x7, 0x7",
       "source": "trainheroic_import",
@@ -845,7 +911,7 @@
       "weight_lb": 135,
       "reps": 5,
       "date": "2025-07-21",
-      "workout": "Lower 1: Freudian Hip 💭",
+      "workout": "Lower 1: Freudian Hip \ud83d\udcad",
       "e1rm_lb": 157.5,
       "source_sets": "90x10, 135x5, 90x6",
       "source": "trainheroic_import",
@@ -857,7 +923,7 @@
       "weight_lb": 200,
       "reps": 14,
       "date": "2025-07-31",
-      "workout": "Lower 2: Lungebob Squarepants 🧽",
+      "workout": "Lower 2: Lungebob Squarepants \ud83e\uddfd",
       "e1rm_lb": 293.3,
       "source_sets": "180x12, 200x14",
       "source": "trainheroic_import",
@@ -869,7 +935,7 @@
       "weight_lb": 185,
       "reps": 12,
       "date": "2025-08-18",
-      "workout": "Lower 1: Freudian Hip 💭",
+      "workout": "Lower 1: Freudian Hip \ud83d\udcad",
       "e1rm_lb": 259.0,
       "source_sets": "140x12, 170x12, 185x12",
       "source": "trainheroic_import"
@@ -880,7 +946,7 @@
       "weight_lb": 20,
       "reps": 8,
       "date": "2025-08-22",
-      "workout": "Upper 2: Band Theft Auto 🚗",
+      "workout": "Upper 2:\u00a0Band Theft Auto \ud83d\ude97",
       "e1rm_lb": 25.3,
       "source_sets": "20x8, 20x8, 20x8",
       "source": "trainheroic_import",
@@ -892,7 +958,7 @@
       "weight_lb": 0,
       "reps": 10,
       "date": "2025-09-16",
-      "workout": "Upper 1:  Key Lime Y 🍰",
+      "workout": "Upper 1:\u00a0 Key Lime Y\u00a0\ud83c\udf70",
       "e1rm_lb": null,
       "source_sets": "0x10, 0x7, 0x6",
       "source": "trainheroic_import",
@@ -904,7 +970,7 @@
       "weight_lb": 170,
       "reps": 9,
       "date": "2025-09-22",
-      "workout": "Lower 1: Times New Roman(ian) ✏️",
+      "workout": "Lower 1: Times New Roman(ian)\u00a0\u270f\ufe0f",
       "e1rm_lb": 221.0,
       "source_sets": "120x15, 150x14, 170x9",
       "source": "trainheroic_import"
@@ -915,7 +981,7 @@
       "weight_lb": 105,
       "reps": 8,
       "date": "2025-10-09",
-      "workout": "Lower 2: Lungebob Squarepants 🧽",
+      "workout": "Lower 2: Lungebob Squarepants \ud83e\uddfd",
       "e1rm_lb": 133.0,
       "source_sets": "105x8, 105x8",
       "source": "trainheroic_import",
@@ -927,7 +993,7 @@
       "weight_lb": 290,
       "reps": 10,
       "date": "2025-11-17",
-      "workout": "Lower 1: Times New Roman(ian) ✏️",
+      "workout": "Lower 1: Times New Roman(ian)\u00a0\u270f\ufe0f",
       "e1rm_lb": 386.7,
       "source_sets": "225x12, 270x12, 290x10",
       "source": "trainheroic_import",
@@ -939,7 +1005,7 @@
       "weight_lb": 42.5,
       "reps": 8,
       "date": "2025-12-09",
-      "workout": "Upper 1:  Crotch and learn 👖",
+      "workout": "Upper 1:\u00a0 Crotch and learn \ud83d\udc56",
       "e1rm_lb": 53.8,
       "source_sets": "42.5x8, 35x7, 30x8",
       "source": "trainheroic_import"
@@ -950,7 +1016,7 @@
       "weight_lb": 45,
       "reps": 8,
       "date": "2025-12-23",
-      "workout": "Upper 1:  Crotch and learn 👖",
+      "workout": "Upper 1:\u00a0 Crotch and learn \ud83d\udc56",
       "e1rm_lb": 57.0,
       "source_sets": "40x12, 45x8",
       "source": "trainheroic_import"
@@ -961,7 +1027,7 @@
       "weight_lb": 12.5,
       "reps": 10,
       "date": "2026-01-30",
-      "workout": "Upper 2: Mr + Mrs (incline) Smith🔫👫",
+      "workout": "Upper 2: Mr + Mrs (incline) Smith\ud83d\udd2b\ud83d\udc6b",
       "e1rm_lb": 16.7,
       "source_sets": "12.5x10, 12.5x10",
       "source": "trainheroic_import",
@@ -973,7 +1039,7 @@
       "weight_lb": 85,
       "reps": 6,
       "date": "2026-03-16",
-      "workout": "Lower 1: Lungebob Squarepants 🧽",
+      "workout": "Lower 1: Lungebob Squarepants \ud83e\uddfd",
       "e1rm_lb": 102.0,
       "source_sets": "45x12, 65x10, 85x6",
       "source": "trainheroic_import"
@@ -984,7 +1050,7 @@
       "weight_lb": 35,
       "reps": 5,
       "date": "2026-03-27",
-      "workout": "Upper 2: It's All In The Dips ⛳️",
+      "workout": "Upper 2: It's All In The Dips \u26f3\ufe0f",
       "e1rm_lb": 40.8,
       "source_sets": "30x10, 35x5, 35x3",
       "source": "trainheroic_import",
@@ -996,7 +1062,7 @@
       "weight_lb": 165,
       "reps": 5,
       "date": "2026-04-06",
-      "workout": "Lower 1: Lungebob Squarepants 🧽",
+      "workout": "Lower 1: Lungebob Squarepants \ud83e\uddfd",
       "e1rm_lb": 192.5,
       "source_sets": "95x10, 145x8, 165x5",
       "source": "trainheroic_import"
@@ -1007,7 +1073,7 @@
       "weight_lb": 27.5,
       "reps": 12,
       "date": "2026-04-10",
-      "workout": "Upper 2: Ghostclusters 👻",
+      "workout": "Upper 2: Ghostclusters \ud83d\udc7b",
       "e1rm_lb": 38.5,
       "source_sets": "25x10, 27.5x12",
       "source": "trainheroic_import"
@@ -1018,7 +1084,7 @@
       "weight_lb": 65,
       "reps": 5,
       "date": "2026-04-20",
-      "workout": "Lower 1: Lungebob Squarepants 🧽",
+      "workout": "Lower 1: Lungebob Squarepants \ud83e\uddfd",
       "e1rm_lb": 75.8,
       "source_sets": "45x12, 65x5, 25x8",
       "source": "trainheroic_import"
@@ -1029,7 +1095,7 @@
       "weight_lb": 50,
       "reps": 12,
       "date": "2026-05-28",
-      "workout": "Lower 2: Cluster f*ck 🤬",
+      "workout": "Lower 2:\u00a0Cluster f*ck \ud83e\udd2c",
       "e1rm_lb": 70.0,
       "source_sets": "50x12, 50x12",
       "source": "trainheroic_import"
@@ -1040,7 +1106,7 @@
       "weight_lb": 140,
       "reps": 10,
       "date": "2026-06-02",
-      "workout": "Upper 1:  Adele - EZ on me 🎤",
+      "workout": "Upper 1:\u00a0\u00a0Adele - EZ on me \ud83c\udfa4",
       "e1rm_lb": 186.7,
       "source_sets": "90x12, 140x10, 140x10",
       "source": "trainheroic_import"
@@ -1051,7 +1117,7 @@
       "weight_lb": 42.5,
       "reps": 8,
       "date": "2026-06-26",
-      "workout": "Upper 2: Raise hell 👹",
+      "workout": "Upper 2: Raise hell \ud83d\udc79",
       "e1rm_lb": 53.8,
       "source_sets": "30x15, 42.5x8",
       "source": "trainheroic_import"
@@ -1062,7 +1128,7 @@
       "weight_lb": 30,
       "reps": 13,
       "date": "2026-07-21",
-      "workout": "Upper 1: Lazy Susan 🤷🏻‍♀️",
+      "workout": "Upper 1: Lazy Susan\u00a0\ud83e\udd37\ud83c\udffb\u200d\u2640\ufe0f",
       "e1rm_lb": 43.0,
       "source_sets": "30x13, 30x9, 30x10",
       "source": "trainheroic_import",
@@ -1074,7 +1140,7 @@
       "weight_lb": 22.5,
       "reps": 8,
       "date": "2026-08-18",
-      "workout": "Upper 1: Lazy Susan 🤷🏻‍♀️",
+      "workout": "Upper 1: Lazy Susan \ud83e\udd37\ud83c\udffb\u200d\u2640\ufe0f",
       "e1rm_lb": 28.5,
       "source_sets": "22.5x8, 22.5x8",
       "source": "trainheroic_import"
@@ -1085,7 +1151,7 @@
       "weight_lb": 90,
       "reps": 4,
       "date": "2026-08-20",
-      "workout": "Lower 2: A Bridge Too Far 🌉",
+      "workout": "Lower 2: A Bridge Too Far \ud83c\udf09",
       "e1rm_lb": 102.0,
       "source_sets": "70x8, 70x15, 90x4, 80x5",
       "source": "trainheroic_import",
@@ -1097,7 +1163,7 @@
       "weight_lb": 35,
       "reps": 9,
       "date": "2026-09-01",
-      "workout": "Upper 1: Lazy Susan 🤷🏻‍♀️",
+      "workout": "Upper 1: Lazy Susan\u00a0\ud83e\udd37\ud83c\udffb\u200d\u2640\ufe0f",
       "e1rm_lb": 45.5,
       "source_sets": "35x9, 35x7",
       "source": "trainheroic_import"
@@ -1108,7 +1174,7 @@
       "weight_lb": 35,
       "reps": 8,
       "date": "2026-09-03",
-      "workout": "Lower 2: A Bridge Too Far 🌉",
+      "workout": "Lower 2: A Bridge Too Far\u00a0\ud83c\udf09",
       "e1rm_lb": 44.3,
       "source_sets": "30x8, 35x8",
       "source": "trainheroic_import"
@@ -1119,7 +1185,7 @@
       "weight_lb": 65,
       "reps": 7,
       "date": "2026-09-11",
-      "workout": "Upper 2: Sup Dog 👋🏽",
+      "workout": "Upper 2: Sup Dog\u00a0\ud83d\udc4b\ud83c\udffd",
       "e1rm_lb": 80.2,
       "source_sets": "65x7, 65x4",
       "source": "trainheroic_import"
@@ -1130,7 +1196,7 @@
       "weight_lb": 55,
       "reps": 8,
       "date": "2026-09-25",
-      "workout": "Upper 2: Pull over🚨",
+      "workout": "Upper 2: Pull over\ud83d\udea8",
       "e1rm_lb": 69.7,
       "source_sets": "55x5, 55x8, 55x8",
       "source": "trainheroic_import",
@@ -1142,7 +1208,7 @@
       "weight_lb": 45,
       "reps": 6,
       "date": "2026-09-25",
-      "workout": "Upper 2: Pull over🚨",
+      "workout": "Upper 2: Pull over\ud83d\udea8",
       "e1rm_lb": 54.0,
       "source_sets": "40x8, 45x6, 45x4",
       "source": "trainheroic_import",
@@ -1154,7 +1220,7 @@
       "weight_lb": 40,
       "reps": 12,
       "date": "2026-10-13",
-      "workout": "Upper 1: Delta force 🪖",
+      "workout": "Upper 1: Delta force \ud83e\ude96",
       "e1rm_lb": 56.0,
       "source_sets": "40x12, 40x7, 40x12",
       "source": "trainheroic_import"
@@ -1165,7 +1231,7 @@
       "weight_lb": 33,
       "reps": 8,
       "date": "2026-10-20",
-      "workout": "Upper 1: Delta force 🪖",
+      "workout": "Upper 1: Delta force \ud83e\ude96",
       "e1rm_lb": 41.8,
       "source_sets": "33x8, 33x8",
       "source": "trainheroic_import",
@@ -1177,7 +1243,7 @@
       "weight_lb": 85,
       "reps": 10,
       "date": "2026-10-23",
-      "workout": "Upper 2: Pull over🚨",
+      "workout": "Upper 2: Pull over\ud83d\udea8",
       "e1rm_lb": 113.3,
       "source_sets": "85x8, 85x10, 85x10",
       "source": "trainheroic_import"
@@ -1188,7 +1254,7 @@
       "weight_lb": 24,
       "reps": 15,
       "date": "2026-11-10",
-      "workout": "Upper 1: Delta force 🪖",
+      "workout": "Upper 1: Delta force \ud83e\ude96",
       "e1rm_lb": 36.0,
       "source_sets": "10x5, 24x15",
       "source": "trainheroic_import"
@@ -1199,7 +1265,7 @@
       "weight_lb": 180,
       "reps": 21,
       "date": "2026-11-16",
-      "workout": "Lower 1: No free lunge 💵",
+      "workout": "Lower 1: No free lunge \ud83d\udcb5",
       "e1rm_lb": 306.0,
       "source_sets": "180x21",
       "source": "trainheroic_import"
@@ -1210,7 +1276,7 @@
       "weight_lb": 225,
       "reps": 21,
       "date": "2026-11-19",
-      "workout": "Lower 2: Hot off the leg press 📰",
+      "workout": "Lower 2: Hot off the leg press \ud83d\udcf0",
       "e1rm_lb": 382.5,
       "source_sets": "225x20, 225x21",
       "source": "trainheroic_import",
@@ -1222,7 +1288,7 @@
       "weight_lb": 320,
       "reps": 12,
       "date": "2026-11-19",
-      "workout": "Lower 2: Hot off the leg press 📰",
+      "workout": "Lower 2: Hot off the leg press \ud83d\udcf0",
       "e1rm_lb": 448.0,
       "source_sets": "180x15, 320x10, 320x12",
       "source": "trainheroic_import"
@@ -1233,7 +1299,7 @@
       "weight_lb": 270,
       "reps": 10,
       "date": "2026-11-26",
-      "workout": "Lower 2: Hot off the leg press 📰",
+      "workout": "Lower 2: Hot off the leg press \ud83d\udcf0",
       "e1rm_lb": 360.0,
       "source_sets": "180x30, 180x30, 270x10",
       "source": "trainheroic_import"
@@ -1244,7 +1310,7 @@
       "weight_lb": 45,
       "reps": 5,
       "date": "2026-11-26",
-      "workout": "Lower 2: Hot off the leg press 📰",
+      "workout": "Lower 2: Hot off the leg press \ud83d\udcf0",
       "e1rm_lb": 52.5,
       "source_sets": "25x8, 40x5, 45x5",
       "source": "trainheroic_import"
@@ -1253,7 +1319,7 @@
   "completed_workouts": [
     {
       "date": "2026-09-01",
-      "session_name": "Upper 1: Lazy Susan 🤷🏻‍♀️",
+      "session_name": "Upper 1: Lazy Susan\u00a0\ud83e\udd37\ud83c\udffb\u200d\u2640\ufe0f",
       "source": "trainheroic_import",
       "log": "logs/2026-09-01.md",
       "exercises": [
@@ -1394,7 +1460,7 @@
     },
     {
       "date": "2026-09-03",
-      "session_name": "Lower 2: A Bridge Too Far 🌉",
+      "session_name": "Lower 2: A Bridge Too Far\u00a0\ud83c\udf09",
       "source": "trainheroic_import",
       "log": "logs/2026-09-03.md",
       "exercises": [
@@ -1517,7 +1583,7 @@
     },
     {
       "date": "2026-09-04",
-      "session_name": "Upper 2: Sup Dog 👋🏽",
+      "session_name": "Upper 2: Sup Dog\u00a0\ud83d\udc4b\ud83c\udffd",
       "source": "trainheroic_import",
       "log": "logs/2026-09-04.md",
       "exercises": [
@@ -1678,7 +1744,7 @@
     },
     {
       "date": "2026-09-07",
-      "session_name": "Lower 1: Bread n' Butter 🍞🧈",
+      "session_name": "Lower 1: Bread n' Butter\u00a0\ud83c\udf5e\ud83e\uddc8",
       "source": "trainheroic_import",
       "log": "logs/2026-09-07.md",
       "exercises": [
@@ -1769,7 +1835,7 @@
     },
     {
       "date": "2026-09-08",
-      "session_name": "Upper 1: Lazy Susan 🤷🏻‍♀️",
+      "session_name": "Upper 1: Lazy Susan\u00a0\ud83e\udd37\ud83c\udffb\u200d\u2640\ufe0f",
       "source": "trainheroic_import",
       "log": "logs/2026-09-08.md",
       "exercises": [
@@ -1889,7 +1955,7 @@
     },
     {
       "date": "2026-09-10",
-      "session_name": "Lower 2: A Bridge Too Far 🌉",
+      "session_name": "Lower 2: A Bridge Too Far\u00a0\ud83c\udf09",
       "source": "trainheroic_import",
       "log": "logs/2026-09-10.md",
       "exercises": [
@@ -2004,7 +2070,7 @@
     },
     {
       "date": "2026-09-11",
-      "session_name": "Upper 2: Sup Dog 👋🏽",
+      "session_name": "Upper 2: Sup Dog\u00a0\ud83d\udc4b\ud83c\udffd",
       "source": "trainheroic_import",
       "log": "logs/2026-09-11.md",
       "exercises": [
@@ -2148,7 +2214,7 @@
     },
     {
       "date": "2026-09-14",
-      "session_name": "Lower 1: Bread n' Butter 🍞🧈",
+      "session_name": "Lower 1: Bread n' Butter\u00a0\ud83c\udf5e\ud83e\uddc8",
       "source": "trainheroic_import",
       "log": "logs/2026-09-14.md",
       "exercises": [
@@ -2243,7 +2309,7 @@
     },
     {
       "date": "2026-09-15",
-      "session_name": "Upper 1: Lazy Susan 🤷🏻‍♀️",
+      "session_name": "Upper 1: Lazy Susan\u00a0\ud83e\udd37\ud83c\udffb\u200d\u2640\ufe0f",
       "source": "trainheroic_import",
       "log": "logs/2026-09-15.md",
       "exercises": [
@@ -2381,7 +2447,7 @@
     },
     {
       "date": "2026-09-17",
-      "session_name": "Lower 2: A Bridge Too Far 🌉",
+      "session_name": "Lower 2: A Bridge Too Far\u00a0\ud83c\udf09",
       "source": "trainheroic_import",
       "log": "logs/2026-09-17.md",
       "exercises": [
@@ -2484,7 +2550,7 @@
     },
     {
       "date": "2026-09-18",
-      "session_name": "Upper 2: Sup Dog 👋🏽",
+      "session_name": "Upper 2: Sup Dog\u00a0\ud83d\udc4b\ud83c\udffd",
       "source": "trainheroic_import",
       "log": "logs/2026-09-18.md",
       "exercises": [
@@ -2609,7 +2675,7 @@
     },
     {
       "date": "2026-09-21",
-      "session_name": "Lower 1: No free lunge 💵",
+      "session_name": "Lower 1: No free lunge \ud83d\udcb5",
       "source": "trainheroic_import",
       "log": "logs/2026-09-21.md",
       "exercises": [
@@ -2703,7 +2769,7 @@
     },
     {
       "date": "2026-09-22",
-      "session_name": "Upper 1: Delta force 🪖",
+      "session_name": "Upper 1: Delta force \ud83e\ude96",
       "source": "trainheroic_import",
       "log": "logs/2026-09-22.md",
       "exercises": [
@@ -2813,7 +2879,7 @@
     },
     {
       "date": "2026-09-24",
-      "session_name": "Lower 2: Hot off the leg press 📰",
+      "session_name": "Lower 2: Hot off the leg press \ud83d\udcf0",
       "source": "trainheroic_import",
       "log": "logs/2026-09-24.md",
       "exercises": [
@@ -2889,7 +2955,7 @@
     },
     {
       "date": "2026-09-25",
-      "session_name": "Upper 2: Pull over🚨",
+      "session_name": "Upper 2: Pull over\ud83d\udea8",
       "source": "trainheroic_import",
       "log": "logs/2026-09-25.md",
       "exercises": [
@@ -2967,7 +3033,7 @@
     },
     {
       "date": "2026-09-28",
-      "session_name": "Lower 1: No free lunge 💵",
+      "session_name": "Lower 1: No free lunge \ud83d\udcb5",
       "source": "trainheroic_import",
       "log": "logs/2026-09-28.md",
       "exercises": [
@@ -3090,7 +3156,7 @@
     },
     {
       "date": "2026-09-29",
-      "session_name": "Upper 1: Delta force 🪖",
+      "session_name": "Upper 1: Delta force \ud83e\ude96",
       "source": "trainheroic_import",
       "log": "logs/2026-09-29.md",
       "exercises": [
@@ -3219,7 +3285,7 @@
     },
     {
       "date": "2026-10-01",
-      "session_name": "Lower 2: Hot off the leg press 📰",
+      "session_name": "Lower 2: Hot off the leg press \ud83d\udcf0",
       "source": "trainheroic_import",
       "log": "logs/2026-10-01.md",
       "exercises": [
@@ -3318,7 +3384,7 @@
     },
     {
       "date": "2026-10-02",
-      "session_name": "Upper 2: Pull over🚨",
+      "session_name": "Upper 2: Pull over\ud83d\udea8",
       "source": "trainheroic_import",
       "log": "logs/2026-10-02.md",
       "exercises": [
@@ -3394,7 +3460,7 @@
     },
     {
       "date": "2026-10-12",
-      "session_name": "Lower 1: No free lunge 💵",
+      "session_name": "Lower 1: No free lunge \ud83d\udcb5",
       "source": "trainheroic_import",
       "log": "logs/2026-10-12.md",
       "exercises": [
@@ -3494,7 +3560,7 @@
     },
     {
       "date": "2026-10-13",
-      "session_name": "Upper 1: Delta force 🪖",
+      "session_name": "Upper 1: Delta force \ud83e\ude96",
       "source": "trainheroic_import",
       "log": "logs/2026-10-13.md",
       "exercises": [
@@ -3605,7 +3671,7 @@
     },
     {
       "date": "2026-10-15",
-      "session_name": "Lower 2: Hot off the leg press 📰",
+      "session_name": "Lower 2: Hot off the leg press \ud83d\udcf0",
       "source": "trainheroic_import",
       "log": "logs/2026-10-15.md",
       "exercises": [
@@ -3704,7 +3770,7 @@
     },
     {
       "date": "2026-10-16",
-      "session_name": "Upper 2: Pull over🚨",
+      "session_name": "Upper 2: Pull over\ud83d\udea8",
       "source": "trainheroic_import",
       "log": "logs/2026-10-16.md",
       "exercises": [
@@ -3797,7 +3863,7 @@
     },
     {
       "date": "2026-10-19",
-      "session_name": "Lower 1: No free lunge 💵",
+      "session_name": "Lower 1: No free lunge \ud83d\udcb5",
       "source": "trainheroic_import",
       "log": "logs/2026-10-19.md",
       "exercises": [
@@ -3896,7 +3962,7 @@
     },
     {
       "date": "2026-10-20",
-      "session_name": "Upper 1: Delta force 🪖",
+      "session_name": "Upper 1: Delta force \ud83e\ude96",
       "source": "trainheroic_import",
       "log": "logs/2026-10-20.md",
       "exercises": [
@@ -4012,7 +4078,7 @@
     },
     {
       "date": "2026-10-22",
-      "session_name": "Lower 2: Hot off the leg press 📰",
+      "session_name": "Lower 2: Hot off the leg press \ud83d\udcf0",
       "source": "trainheroic_import",
       "log": "logs/2026-10-22.md",
       "exercises": [
@@ -4049,7 +4115,7 @@
               "reps": 10
             }
           ],
-          "notes": "10’s"
+          "notes": "10\u2019s"
         },
         {
           "name": "Leg Press (glutes)",
@@ -4108,7 +4174,7 @@
     },
     {
       "date": "2026-10-23",
-      "session_name": "Upper 2: Pull over🚨",
+      "session_name": "Upper 2: Pull over\ud83d\udea8",
       "source": "trainheroic_import",
       "log": "logs/2026-10-23.md",
       "exercises": [
@@ -4243,7 +4309,7 @@
     },
     {
       "date": "2026-10-26",
-      "session_name": "Lower 1: No free lunge 💵",
+      "session_name": "Lower 1: No free lunge \ud83d\udcb5",
       "source": "trainheroic_import",
       "log": "logs/2026-10-26.md",
       "exercises": [
@@ -4348,7 +4414,7 @@
     },
     {
       "date": "2026-10-27",
-      "session_name": "Upper 1: Delta force 🪖",
+      "session_name": "Upper 1: Delta force \ud83e\ude96",
       "source": "trainheroic_import",
       "log": "logs/2026-10-27.md",
       "exercises": [
@@ -4447,7 +4513,7 @@
     },
     {
       "date": "2026-10-29",
-      "session_name": "Lower 2: Hot off the leg press 📰",
+      "session_name": "Lower 2: Hot off the leg press \ud83d\udcf0",
       "source": "trainheroic_import",
       "log": "logs/2026-10-29.md",
       "exercises": [
@@ -4547,7 +4613,7 @@
     },
     {
       "date": "2026-10-30",
-      "session_name": "Upper 2: Pull over🚨",
+      "session_name": "Upper 2: Pull over\ud83d\udea8",
       "source": "trainheroic_import",
       "log": "logs/2026-10-30.md",
       "exercises": [
@@ -4630,7 +4696,7 @@
     },
     {
       "date": "2026-11-02",
-      "session_name": "Lower 1: No free lunge 💵",
+      "session_name": "Lower 1: No free lunge \ud83d\udcb5",
       "source": "trainheroic_import",
       "log": "logs/2026-11-02.md",
       "exercises": [
@@ -4701,7 +4767,7 @@
     },
     {
       "date": "2026-11-03",
-      "session_name": "Upper 1: Delta force 🪖",
+      "session_name": "Upper 1: Delta force \ud83e\ude96",
       "source": "trainheroic_import",
       "log": "logs/2026-11-03.md",
       "exercises": [
@@ -4830,7 +4896,7 @@
     },
     {
       "date": "2026-11-05",
-      "session_name": "Lower 2: Hot off the leg press 📰",
+      "session_name": "Lower 2: Hot off the leg press \ud83d\udcf0",
       "source": "trainheroic_import",
       "log": "logs/2026-11-05.md",
       "exercises": [
@@ -4929,7 +4995,7 @@
     },
     {
       "date": "2026-11-09",
-      "session_name": "Lower 1: No free lunge 💵",
+      "session_name": "Lower 1: No free lunge \ud83d\udcb5",
       "source": "trainheroic_import",
       "log": "logs/2026-11-09.md",
       "exercises": [
@@ -4999,7 +5065,7 @@
     },
     {
       "date": "2026-11-10",
-      "session_name": "Upper 1: Delta force 🪖",
+      "session_name": "Upper 1: Delta force \ud83e\ude96",
       "source": "trainheroic_import",
       "log": "logs/2026-11-10.md",
       "exercises": [
@@ -5109,7 +5175,7 @@
     },
     {
       "date": "2026-11-12",
-      "session_name": "Lower 2: Hot off the leg press 📰",
+      "session_name": "Lower 2: Hot off the leg press \ud83d\udcf0",
       "source": "trainheroic_import",
       "log": "logs/2026-11-12.md",
       "exercises": [
@@ -5208,7 +5274,7 @@
     },
     {
       "date": "2026-11-13",
-      "session_name": "Upper 2: 🔨 Hammer time",
+      "session_name": "Upper 2: \ud83d\udd28 Hammer time",
       "source": "trainheroic_import",
       "log": "logs/2026-11-13.md",
       "exercises": [
@@ -5313,7 +5379,7 @@
     },
     {
       "date": "2026-11-16",
-      "session_name": "Lower 1: No free lunge 💵",
+      "session_name": "Lower 1: No free lunge \ud83d\udcb5",
       "source": "trainheroic_import",
       "log": "logs/2026-11-16.md",
       "exercises": [
@@ -5349,7 +5415,7 @@
     },
     {
       "date": "2026-11-17",
-      "session_name": "Upper 1: Delta force 🪖",
+      "session_name": "Upper 1: Delta force \ud83e\ude96",
       "source": "trainheroic_import",
       "log": "logs/2026-11-17.md",
       "exercises": [
@@ -5465,7 +5531,7 @@
     },
     {
       "date": "2026-11-19",
-      "session_name": "Lower 2: Hot off the leg press 📰",
+      "session_name": "Lower 2: Hot off the leg press \ud83d\udcf0",
       "source": "trainheroic_import",
       "log": "logs/2026-11-19.md",
       "exercises": [
@@ -5564,7 +5630,7 @@
     },
     {
       "date": "2026-11-20",
-      "session_name": "Upper 2: 🔨 Hammer time",
+      "session_name": "Upper 2: \ud83d\udd28 Hammer time",
       "source": "trainheroic_import",
       "log": "logs/2026-11-20.md",
       "exercises": [
@@ -5641,7 +5707,7 @@
     },
     {
       "date": "2026-11-23",
-      "session_name": "Lower 1: No free lunge 💵",
+      "session_name": "Lower 1: No free lunge \ud83d\udcb5",
       "source": "trainheroic_import",
       "log": "logs/2026-11-23.md",
       "exercises": [
@@ -5723,7 +5789,7 @@
     },
     {
       "date": "2026-11-24",
-      "session_name": "Upper 1: Delta force 🪖",
+      "session_name": "Upper 1: Delta force \ud83e\ude96",
       "source": "trainheroic_import",
       "log": "logs/2026-11-24.md",
       "exercises": [
@@ -5839,7 +5905,7 @@
     },
     {
       "date": "2026-11-26",
-      "session_name": "Lower 2: Hot off the leg press 📰",
+      "session_name": "Lower 2: Hot off the leg press \ud83d\udcf0",
       "source": "trainheroic_import",
       "log": "logs/2026-11-26.md",
       "exercises": [
@@ -5947,11 +6013,245 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "session_name": "Saturday preview \u2014 Optional Cardio & Conditioning (lifting + cardio)",
+      "source": "live_log",
+      "log": "logs/2026-11-28.md",
+      "timezone": "America/Phoenix",
+      "start_time": "10:54",
+      "end_time": "12:19",
+      "exercises": [
+        {
+          "name": "Narrow-Grip Row",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 70,
+              "unit": "lb",
+              "reps": 15
+            },
+            {
+              "set": 2,
+              "weight_lb": 85,
+              "unit": "lb",
+              "reps": 10
+            },
+            {
+              "set": 3,
+              "weight_lb": 85,
+              "unit": "lb",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "name": "Rear Delt Pec Deck",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 40,
+              "unit": "lb",
+              "reps": 12
+            },
+            {
+              "set": 2,
+              "weight_lb": 40,
+              "unit": "lb",
+              "reps": 15
+            },
+            {
+              "set": 3,
+              "weight_lb": 45,
+              "unit": "lb",
+              "reps": 18
+            }
+          ]
+        },
+        {
+          "name": "Lying Lateral Raise",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 10,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "per dumbbell"
+            },
+            {
+              "set": 2,
+              "weight_lb": 10,
+              "unit": "lb",
+              "reps": 15,
+              "notes": "per dumbbell"
+            },
+            {
+              "set": 3,
+              "weight_lb": 12.5,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "per dumbbell"
+            }
+          ]
+        },
+        {
+          "name": "Heels-Elevated Squat",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 0,
+              "unit": "BW",
+              "reps": 20
+            },
+            {
+              "set": 2,
+              "weight_lb": 0,
+              "unit": "BW",
+              "reps": 20
+            },
+            {
+              "set": 3,
+              "weight_lb": 0,
+              "unit": "BW",
+              "reps": 25
+            },
+            {
+              "set": 4,
+              "weight_lb": 45,
+              "unit": "lb",
+              "reps": 20,
+              "notes": "held dumbbell, heels elevated"
+            }
+          ]
+        },
+        {
+          "name": "Lying DB Skull Crusher",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 10,
+              "unit": "lb",
+              "reps": 15,
+              "notes": "per dumbbell"
+            },
+            {
+              "set": 2,
+              "weight_lb": 15,
+              "unit": "lb",
+              "reps": 11,
+              "notes": "per dumbbell"
+            },
+            {
+              "set": 3,
+              "weight_lb": 15,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "per dumbbell"
+            }
+          ]
+        },
+        {
+          "name": "DB Shoulder Press",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 25,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "per dumbbell"
+            },
+            {
+              "set": 2,
+              "weight_lb": 25,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "per dumbbell"
+            }
+          ]
+        },
+        {
+          "name": "DB Hammer Curl",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 10,
+              "unit": "lb",
+              "reps": 30,
+              "notes": "per dumbbell"
+            },
+            {
+              "set": 2,
+              "weight_lb": 17.5,
+              "unit": "lb",
+              "reps": 15,
+              "notes": "per dumbbell"
+            }
+          ]
+        },
+        {
+          "name": "Bent-Over DB Rear Delt Raise",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 10,
+              "unit": "lb",
+              "reps": 20,
+              "notes": "per dumbbell"
+            },
+            {
+              "set": 2,
+              "weight_lb": 10,
+              "unit": "lb",
+              "reps": 15,
+              "notes": "per dumbbell"
+            }
+          ]
+        },
+        {
+          "name": "Single-Arm Tricep Pushdown",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 9,
+              "unit": "lb",
+              "reps": 10,
+              "notes": "per arm"
+            },
+            {
+              "set": 2,
+              "weight_lb": 9,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "per arm"
+            }
+          ]
+        },
+        {
+          "name": "Stair Stepper",
+          "sets": [
+            {
+              "set": 1,
+              "duration_min": 10
+            }
+          ]
+        },
+        {
+          "name": "Walk",
+          "sets": [
+            {
+              "set": 1,
+              "duration_min": 15,
+              "speed_mph": 3.5
+            }
+          ]
+        }
+      ]
     }
   ],
   "weekly_reviews": [],
   "missed_sessions": [],
-  "notes": "Working weights start empty. After each session, log actual loads, reps, and RPE, then update the matching working_weights entry. Add a personal_records object when a reported set is a best-to-date for that lift and rep range. Do not invent loads. preferred_start_date is Monday, November 30, 2026 in America/Phoenix so the weekly calendar lines up. Split: Mon quad squat, Tue upper push, Wed posterior hinge, Thu back/pull, Fri full lower and core. TrainHeroic history imported 2026-11-25 (729 logged sessions, 2022-01-03 to 2026-11-26). Use imported working weights as Week 1 starting references and adjust to the prescribed RPE.",
+  "notes": "Working weights start empty. After each session, log actual loads, reps, and RPE, then update the matching working_weights entry. Add a personal_records object when a reported set is a best-to-date for that lift and rep range. Do not invent loads. preferred_start_date is Monday, November 30, 2026 in America/Phoenix so the weekly calendar lines up. Split: Mon quad squat, Tue upper push, Wed posterior hinge, Thu back/pull, Fri full lower and core. TrainHeroic history imported 2026-11-25 (729 logged sessions, 2022-01-03 to 2026-11-26). Use imported working weights as Week 1 starting references and adjust to the prescribed RPE. Logged 2026-11-28 Saturday preview (lifting + cardio) before the mesocycle start date; status remains ready_to_start.",
   "trainheroic_import": {
     "imported_on": "2026-11-25",
     "timezone": "America/Phoenix",
