@@ -5,12 +5,12 @@
   "timezone": "America/Phoenix",
   "mesocycle": 1,
   "mesocycle_length_weeks": 4,
-  "status": "ready_to_start",
-  "start_date": null,
+  "status": "in-progress",
+  "start_date": "2026-11-30",
   "preferred_start_date": "2026-11-30",
   "current_week": 1,
-  "current_day": "monday",
-  "last_completed_date": "2026-11-28",
+  "current_day": "wednesday",
+  "last_completed_date": "2026-12-01",
   "schedule": {
     "monday": {
       "id": "lower_quad",
@@ -48,7 +48,7 @@
       "reps": 10,
       "rpe": null,
       "unit": "lb",
-      "notes": "Establish in Week 1 Monday primary. Note if swapped to goblet, hack, or safety-bar squat. Imported from TrainHeroic: Back Squat on 2025-05-29 (0x12, 95x10). Last logged 2025-05-29 \u2014 treat as a starting reference, not a current max. Re-establish in Week 1.",
+      "notes": "Establish in Week 1 Monday primary. Note if swapped to goblet, hack, or safety-bar squat. Imported from TrainHeroic: Back Squat on 2025-05-29 (0x12, 95x10). Last logged 2025-05-29 \u2014 treat as a starting reference, not a current max. Week 1 Monday (2026-11-30) swapped to heels-elevated goblet squat 50x14 (no pause) and 50x9 (paused). Do not lower or replace this 95x10 back-squat reference from that variation.",
       "source_exercise": "Back Squat",
       "source_date": "2025-05-29",
       "source_workout": "Lower 2: Green legs & ham \ud83e\udd5a",
@@ -65,6 +65,22 @@
       },
       "related_lifts": [
         {
+          "exercise": "Heels-Elevated Goblet Squat",
+          "date": "2026-11-30",
+          "weight_lb": 50,
+          "reps": 14,
+          "sets": "50x14 (no pause), 50x9 (paused)",
+          "notes": "Monday back-squat swap. 50x14 with no pause is more reps at 50 lb than the prior goblet best of 50x12 (2026-05-28); the paused set was 50x9. Not used to replace the 95x10 back-squat working weight."
+        },
+        {
+          "exercise": "Single-Leg Hack Squat",
+          "date": "2026-11-30",
+          "weight_lb": 0,
+          "reps": 12,
+          "sets": "0x12, 0x12",
+          "notes": "Sled only, no added weight. Logged on Week 1 Monday; not used to replace the back-squat working weight."
+        },
+        {
           "exercise": "Hack Squat",
           "date": "2026-04-30",
           "weight_lb": 90,
@@ -79,7 +95,7 @@
       "reps": 12,
       "rpe": null,
       "unit": "lb",
-      "notes": "Monday accessory. Machine load as written on the stack or sled. Imported from TrainHeroic: Leg Press (glutes) on 2026-11-19 (180x15, 320x10, 320x12). Used this session instead of the lighter 2026-11-26 log (90x12, 90x12).",
+      "notes": "Monday accessory. Machine load as written on the stack or sled. Imported from TrainHeroic: Leg Press (glutes) on 2026-11-19 (180x15, 320x10, 320x12). Used this session instead of the lighter 2026-11-26 log (90x12, 90x12). This 320x12 working weight is the glute-focused stance and must be tracked separately from the quad-focus (low-feet) press. Latest related session on 2026-11-30: Leg Press (quad-focus, low feet) 90x15, 90x15 \u2014 Jennifer's quad-focus baseline is about 90 lb. Do not lower the 320x12 glute-focused working weight from the quad-focus variation.",
       "source_exercise": "Leg Press (glutes)",
       "source_date": "2026-11-19",
       "source_workout": "Lower 2: Hot off the leg press \ud83d\udcf0",
@@ -110,6 +126,14 @@
       },
       "related_lifts": [
         {
+          "exercise": "Leg Press (quad-focus, low feet)",
+          "date": "2026-11-30",
+          "weight_lb": 90,
+          "reps": 15,
+          "sets": "90x15, 90x15",
+          "notes": "Feet low on the platform, quad stance. Jennifer's quad-focus baseline is about 90 lb. Track separately from the 320x12 glute-focused leg press. Not used to replace that working weight."
+        },
+        {
           "exercise": "SL Leg Press (Glutes)",
           "date": "2026-02-16",
           "weight_lb": 45,
@@ -124,7 +148,7 @@
       "reps": 8,
       "rpe": null,
       "unit": "lb",
-      "notes": "Monday accessory. Imported from TrainHeroic: Leg Extensions on 2026-11-23 (115x8, 115x8).",
+      "notes": "Monday accessory. Imported from TrainHeroic: Leg Extensions on 2026-11-23 (115x8, 115x8). Latest related session on 2026-11-30: drop sets 100x12 \u2192 85x4 \u2192 70x4 and 100x12 \u2192 85x5 \u2192 70x6. Do not lower the 115x8 working weight from those drop sets.",
       "source_exercise": "Leg Extensions",
       "source_date": "2026-11-23",
       "source_workout": "Lower 1: No free lunge \ud83d\udcb5",
@@ -138,7 +162,17 @@
         "reps": 9,
         "scheme": "120x15, 150x14, 170x9",
         "e1rm_lb": 221.0
-      }
+      },
+      "related_lifts": [
+        {
+          "exercise": "Leg Extension (drop set)",
+          "date": "2026-11-30",
+          "weight_lb": 100,
+          "reps": 12,
+          "sets": "100x12 \u2192 85x4 \u2192 70x4, 100x12 \u2192 85x5 \u2192 70x6",
+          "notes": "Two drop sets rather than straight sets. Starting load 100 lb was not used to replace the 115x8 working weight."
+        }
+      ]
     },
     "leg_curl": {
       "name": "Seated or Lying Leg Curl",
@@ -146,7 +180,7 @@
       "reps": 5,
       "rpe": null,
       "unit": "lb",
-      "notes": "Used Monday (lighter) and Wednesday (main hamstring accessory). Note seated vs lying. Imported from TrainHeroic: SL Seated Ham Curl on 2026-11-26 (25x8, 40x5, 45x5).",
+      "notes": "Used Monday (lighter) and Wednesday (main hamstring accessory). Note seated vs lying. Imported from TrainHeroic: SL Seated Ham Curl on 2026-11-26 (25x8, 40x5, 45x5). Latest related session on 2026-11-30: Lying Leg Curl (new setup) 40x8, 40x9. Do not lower the 45x5 seated working weight from this new lying setup.",
       "source_exercise": "SL Seated Ham Curl",
       "source_date": "2026-11-26",
       "source_workout": "Lower 2: Hot off the leg press \ud83d\udcf0",
@@ -172,6 +206,14 @@
       },
       "related_lifts": [
         {
+          "exercise": "Lying Leg Curl (new setup)",
+          "date": "2026-11-30",
+          "weight_lb": 40,
+          "reps": 9,
+          "sets": "40x8, 40x9",
+          "notes": "New setup, starting at 40 lb. Track separately from the SL seated ham curl 45x5 working weight. Not used to replace that working weight."
+        },
+        {
           "exercise": "Seated Hamstring Curls",
           "date": "2026-10-22",
           "weight_lb": 70,
@@ -193,7 +235,7 @@
       "reps": 15,
       "rpe": null,
       "unit": "lb",
-      "notes": "Monday finisher. Imported from TrainHeroic: Standing Calf Raise Machine on 2026-11-23 (150x15, 0x25).",
+      "notes": "Monday finisher. Imported from TrainHeroic: Standing Calf Raise Machine on 2026-11-23 (150x15, 0x25). Latest session on 2026-11-30: 150x15 for one set only; left ankle hurting, remaining sets skipped. Working weight unchanged.",
       "source_exercise": "Standing Calf Raise Machine",
       "source_date": "2026-11-23",
       "source_workout": "Lower 1: No free lunge \ud83d\udcb5",
@@ -224,7 +266,7 @@
       "reps": 5,
       "rpe": null,
       "unit": "lb",
-      "notes": "Establish in Week 1 Tuesday primary. Imported from TrainHeroic: Flat BB Press on 2025-04-29 (65x5, 65x5). Last logged 2025-04-29 \u2014 treat as a starting reference, not a current max. Re-establish in Week 1.",
+      "notes": "Establish in Week 1 Tuesday primary. Imported from TrainHeroic: Flat BB Press on 2025-04-29 (65x5, 65x5). Last logged 2025-04-29 \u2014 treat as a starting reference, not a current max. Re-establish in Week 1. Week 1 Tuesday (2026-12-01) swapped to 45\u00b0 incline DB bench press (35x5, 35x5, 35x4 per dumbbell). Do not lower or replace this 65x5 barbell-bench reference from that variation.",
       "source_exercise": "Flat BB Press",
       "source_date": "2025-04-29",
       "source_workout": "Upper 1: Benchmark Twain \ud83d\udcda",
@@ -240,6 +282,14 @@
         "e1rm_lb": 84.5
       },
       "related_lifts": [
+        {
+          "exercise": "Incline DB Bench Press (45\u00b0)",
+          "date": "2026-12-01",
+          "weight_lb": 35,
+          "reps": 5,
+          "sets": "35x5, 35x5, 35x4",
+          "notes": "Load per dumbbell. Swapped in for barbell bench (also changed from a planned 60\u00b0 angle). Recorded as a related variation under incline_db_bench as well. Not used to replace the 65x5 barbell-bench working weight."
+        },
         {
           "exercise": "Chest Press Machine",
           "date": "2026-10-30",
@@ -301,7 +351,7 @@
       "reps": 12,
       "rpe": null,
       "unit": "lb",
-      "notes": "Tuesday accessory. Load per dumbbell if applicable. Imported from TrainHeroic: Incline DB Press (60 degree) on 2026-11-24 (30x10, 30x12).",
+      "notes": "Tuesday accessory. Load per dumbbell if applicable. Imported from TrainHeroic: Incline DB Press (60 degree) on 2026-11-24 (30x10, 30x12). Latest related session on 2026-12-01: Incline DB Bench Press (45\u00b0) 35x5, 35x5, 35x4 (per dumbbell), also used as the Tuesday primary swap. Do not lower or replace this 60\u00b0 30x12 working weight from the 45\u00b0 variation.",
       "source_exercise": "Incline DB Press (60 degree)",
       "source_date": "2026-11-24",
       "source_workout": "Upper 1: Delta force \ud83e\ude96",
@@ -318,6 +368,14 @@
       },
       "related_lifts": [
         {
+          "exercise": "Incline DB Bench Press (45\u00b0)",
+          "date": "2026-12-01",
+          "weight_lb": 35,
+          "reps": 5,
+          "sets": "35x5, 35x5, 35x4",
+          "notes": "Load per dumbbell. New 45\u00b0 baseline; also used as the Week 1 Tuesday primary in place of barbell bench. Not used to replace the 60\u00b0 incline DB press 30x12 working weight."
+        },
+        {
           "exercise": "Incline smith machine press",
           "date": "2026-04-03",
           "weight_lb": 35,
@@ -332,7 +390,7 @@
       "reps": 12,
       "rpe": null,
       "unit": "lb",
-      "notes": "Tuesday accessory. Load per dumbbell. Updated from 2026-11-28 Lying Lateral Raise (10x12, 10x15, 12.5x12). Stay at 12.5 lb until 15 clean reps. Prior TrainHeroic baseline was SA behind the back lateral raise on 2026-11-20 (10x10, 10x12). All-time best remains 22.5x8 on 2026-08-18.",
+      "notes": "Tuesday accessory. Load per dumbbell. Updated from 2026-11-28 Lying Lateral Raise (10x12, 10x15, 12.5x12). Latest session on 2026-12-01: Lying Lateral Raise 12.5x10, 12.5x12, 12.5x12, plus Forward-Leaning Lateral Raise 12.5x12, 12.5x12. Stay at 12.5 lb until 15 clean reps. Prior TrainHeroic baseline was SA behind the back lateral raise on 2026-11-20 (10x10, 10x12). All-time best remains 22.5x8 on 2026-08-18.",
       "source_exercise": "Lying Lateral Raise",
       "source_date": "2026-11-28",
       "source_workout": "Saturday preview \u2014 lifting + cardio",
@@ -348,6 +406,22 @@
         "e1rm_lb": 28.5
       },
       "related_lifts": [
+        {
+          "exercise": "Lying Lateral Raise",
+          "date": "2026-12-01",
+          "weight_lb": 12.5,
+          "reps": 12,
+          "sets": "12.5x10, 12.5x12, 12.5x12",
+          "notes": "Load per dumbbell. Stay at 12.5 lb until 15 clean reps."
+        },
+        {
+          "exercise": "Forward-Leaning Lateral Raise",
+          "date": "2026-12-01",
+          "weight_lb": 12.5,
+          "reps": 12,
+          "sets": "12.5x12, 12.5x12",
+          "notes": "Load per dumbbell. Superset with bent-over rear delt raises."
+        },
         {
           "exercise": "SA behind the back lateral raise",
           "date": "2026-11-20",
@@ -370,7 +444,7 @@
       "reps": 12,
       "rpe": null,
       "unit": "lb",
-      "notes": "Tuesday accessory. Imported from TrainHeroic: OH Tricep Ext (DB) on 2026-10-02 (30x10, 30x12). A more recent but lighter variation on 2026-11-28 was Lying DB Skull Crusher (10x15, 15x11, 15x12) and was not used to replace this working weight.",
+      "notes": "Tuesday accessory. Imported from TrainHeroic: OH Tricep Ext (DB) on 2026-10-02 (30x10, 30x12). Latest session on 2026-12-01: skull crushers 30x12, 30x12, 30x12 (sets 1\u20132 logged as barbell; set 3 implement unconfirmed, barbell vs dumbbell). A lighter variation the same day was Triceps Extension 27.5x12, 27.5x12, 27.5x12, 27.5x10 (set 4 reps unconfirmed; live log sounded like \u201cten minutes,\u201d assumed 10 reps). A more recent but lighter variation on 2026-11-28 was Lying DB Skull Crusher (10x15, 15x11, 15x12). Neither variation was used to replace this 30x12 working weight.",
       "source_exercise": "OH Tricep Ext (DB)",
       "source_date": "2026-10-02",
       "source_workout": "Upper 2: Pull over\ud83d\udea8",
@@ -390,7 +464,25 @@
         "reps": 8,
         "scheme": "30x15, 42.5x8",
         "e1rm_lb": 53.8
-      }
+      },
+      "related_lifts": [
+        {
+          "exercise": "Skull Crusher",
+          "date": "2026-12-01",
+          "weight_lb": 30,
+          "reps": 12,
+          "sets": "30x12, 30x12, 30x12",
+          "notes": "Sets 1\u20132 logged as barbell; set 3 implement unconfirmed (barbell vs dumbbell). Matches the 30x12 working weight."
+        },
+        {
+          "exercise": "Triceps Extension",
+          "date": "2026-12-01",
+          "weight_lb": 27.5,
+          "reps": 12,
+          "sets": "27.5x12, 27.5x12, 27.5x12, 27.5x10",
+          "notes": "Set 4 reps unconfirmed (assumed 10 from \u201cten minutes\u201d). Not used to replace the 30x12 working weight."
+        }
+      ]
     },
     "triceps_pushdown": {
       "name": "Triceps Pushdown",
@@ -483,7 +575,7 @@
       "reps": 12,
       "rpe": null,
       "unit": "lb",
-      "notes": "Wednesday accessory. Load per side, and which variation. Imported from TrainHeroic: FFE Reverse Lunge on 2026-11-23 (45x12, 65x12).",
+      "notes": "Wednesday accessory. Load per side, and which variation. Imported from TrainHeroic: FFE Reverse Lunge on 2026-11-23 (45x12, 65x12). Latest related session on 2026-11-30: Walking Lunges 20 lb DBs x 18 / leg for 3 sets. Not used to replace the 65x12 FFE reverse-lunge working weight.",
       "source_exercise": "FFE Reverse Lunge",
       "source_date": "2026-11-23",
       "source_workout": "Lower 1: No free lunge \ud83d\udcb5",
@@ -497,7 +589,17 @@
         "reps": 6,
         "scheme": "45x12, 65x10, 85x6",
         "e1rm_lb": 102.0
-      }
+      },
+      "related_lifts": [
+        {
+          "exercise": "Walking Lunges",
+          "date": "2026-11-30",
+          "weight_lb": 20,
+          "reps": 18,
+          "sets": "20x18, 20x18, 20x18",
+          "notes": "Load per dumbbell; 18 reps per leg. Logged on Week 1 Monday. Not used to replace the 65x12 FFE reverse-lunge working weight."
+        }
+      ]
     },
     "back_extension": {
       "name": "45-Degree Back Extension",
@@ -505,7 +607,7 @@
       "reps": 10,
       "rpe": null,
       "unit": "lb",
-      "notes": "Wednesday accessory and Friday hinge-balance option. Bodyweight or added load. Imported from TrainHeroic: 45 Degree hip extension on 2025-08-25 (140x10, 170x10, 170x10). Last logged 2025-08-25 \u2014 treat as a starting reference, not a current max. Re-establish in Week 1.",
+      "notes": "Wednesday accessory and Friday hinge-balance option. Bodyweight or added load. Imported from TrainHeroic: 45 Degree hip extension on 2025-08-25 (140x10, 170x10, 170x10). Last logged 2025-08-25 \u2014 treat as a starting reference, not a current max. Re-establish in Week 1. Latest related session on 2026-11-30: Back Extension BWx30, 25x20. Do not lower the 170x10 reference from this re-establish session.",
       "source_exercise": "45 Degree hip extension",
       "source_date": "2025-08-25",
       "source_workout": "Lower 1: Freudian Hip \ud83d\udcad",
@@ -519,7 +621,17 @@
         "reps": 12,
         "scheme": "140x12, 170x12, 185x12",
         "e1rm_lb": 259.0
-      }
+      },
+      "related_lifts": [
+        {
+          "exercise": "Back Extension",
+          "date": "2026-11-30",
+          "weight_lb": 25,
+          "reps": 20,
+          "sets": "BWx30, 25x20",
+          "notes": "Logged on Week 1 Monday. Not used to replace the 170x10 (2025-08-25) working-weight reference."
+        }
+      ]
     },
     "barbell_or_chest_supported_row": {
       "name": "Barbell or Chest-Supported T-Bar Row",
@@ -565,7 +677,7 @@
       "reps": 10,
       "rpe": null,
       "unit": "lb",
-      "notes": "Thursday secondary. Use BW, BW plus added load, or pulldown stack. Note which variation. Imported from TrainHeroic: Close Grip Pulldown on 2026-11-20 (78x10, 85x10).",
+      "notes": "Thursday secondary. Use BW, BW plus added load, or pulldown stack. Note which variation. Imported from TrainHeroic: Close Grip Pulldown on 2026-11-20 (78x10, 85x10). Latest related session on 2026-12-01: Unassisted Pull-Up, 10 sets x 4 reps bodyweight with 1 minute rest. Not used to replace the 85x10 pulldown working weight.",
       "source_exercise": "Close Grip Pulldown",
       "source_date": "2026-11-20",
       "source_workout": "Upper 2: \ud83d\udd28 Hammer time",
@@ -590,6 +702,14 @@
         "e1rm_lb": 160.3
       },
       "related_lifts": [
+        {
+          "exercise": "Unassisted Pull-Up",
+          "date": "2026-12-01",
+          "weight_lb": 0,
+          "reps": 4,
+          "sets": "10 sets x 4, bodyweight, 1 min rest",
+          "notes": "Logged on Week 1 Tuesday (not the programmed Thursday pull day). Not used to replace the 85x10 pulldown working weight."
+        },
         {
           "exercise": "Assisted Pull-ups",
           "date": "2026-08-18",
@@ -663,7 +783,7 @@
       "reps": 15,
       "rpe": null,
       "unit": "lb",
-      "notes": "Thursday accessory. Working weight remains Rear Delt Cable Fly 7.5x15 (2026-10-27) because pec-deck and dumbbell loads are not interchangeable with the cable stack. Latest related sessions on 2026-11-28: Rear Delt Pec Deck 40x12, 40x15, 45x18 (next: 50 lb); Bent-Over DB Rear Delt Raise 10x20, 10x15 (next: 12.5 lb).",
+      "notes": "Thursday accessory. Working weight remains Rear Delt Cable Fly 7.5x15 (2026-10-27) because pec-deck and dumbbell loads are not interchangeable with the cable stack. Latest related sessions on 2026-12-01: Bent-Over DB Rear Delt Raise 12.5x9, 12.5x12 (per dumbbell; the 12.5 lb jump suggested after 2026-11-28); Wide-Grip Rear Delt Raise 10x22, 10x22. Prior 2026-11-28 related sessions: Rear Delt Pec Deck 40x12, 40x15, 45x18 (next: 50 lb); Bent-Over DB Rear Delt Raise 10x20, 10x15.",
       "source_exercise": "Rear Delt Cable Fly (+SA Version)",
       "source_date": "2026-10-27",
       "source_workout": "Upper 1: Delta force \ud83e\ude96",
@@ -679,6 +799,22 @@
         "e1rm_lb": 56.0
       },
       "related_lifts": [
+        {
+          "exercise": "Bent-Over DB Rear Delt Raise",
+          "date": "2026-12-01",
+          "weight_lb": 12.5,
+          "reps": 12,
+          "sets": "12.5x9, 12.5x12",
+          "notes": "Load per dumbbell. Superset with forward-leaning lateral raises. Stay at 12.5 lb and try to get both sets to 12\u201315."
+        },
+        {
+          "exercise": "Wide-Grip Rear Delt Raise",
+          "date": "2026-12-01",
+          "weight_lb": 10,
+          "reps": 22,
+          "sets": "10x22, 10x22",
+          "notes": "Logged as wide-grip rear delts. Not interchangeable with the 7.5x15 cable-fly working weight."
+        },
         {
           "exercise": "Rear Delt Pec Deck",
           "date": "2026-11-28",
@@ -747,7 +883,7 @@
       "reps": 20,
       "rpe": null,
       "unit": "lb",
-      "notes": "Establish in Week 1 Friday primary. Note front squat vs goblet or safety-bar swap. Updated from 2026-11-28 Heels-Elevated Squats (BW x20, BW x20, BW x25, 45 lb DB x20). 45x20 is a rep PR at 45 lb versus the prior goblet working set of 45x12 on 2026-08-31. All-time goblet best remains 50x12 on 2026-05-28.",
+      "notes": "Establish in Week 1 Friday primary. Note front squat vs goblet or safety-bar swap. Updated from 2026-11-28 Heels-Elevated Squats (BW x20, BW x20, BW x25, 45 lb DB x20). 45x20 is a rep PR at 45 lb versus the prior goblet working set of 45x12 on 2026-08-31. All-time goblet best remains 50x12 on 2026-05-28. Related 2026-11-30 heels-elevated goblet squat 50x14 (no pause) and 50x9 (paused) was a Monday back-squat swap and was not used to replace this 45x20 Friday working weight. Related 2026-12-01 heels-elevated squats were bodyweight x25, x25, x25.",
       "source_exercise": "Heels-Elevated DB Squat",
       "source_date": "2026-11-28",
       "source_workout": "Saturday preview \u2014 lifting + cardio",
@@ -763,6 +899,22 @@
         "e1rm_lb": 70.0
       },
       "related_lifts": [
+        {
+          "exercise": "Heels-Elevated Goblet Squat",
+          "date": "2026-11-30",
+          "weight_lb": 50,
+          "reps": 14,
+          "sets": "50x14 (no pause), 50x9 (paused)",
+          "notes": "Monday back-squat swap. 50x14 with no pause is more reps at 50 lb than the prior goblet best of 50x12 (2026-05-28); the paused set was 50x9. Not used to replace the Friday 45x20 working weight."
+        },
+        {
+          "exercise": "Heels-Elevated Squat",
+          "date": "2026-12-01",
+          "weight_lb": 0,
+          "reps": 25,
+          "sets": "BWx25, BWx25, BWx25",
+          "notes": "Bodyweight, paired with lying lateral raises on Tuesday."
+        },
         {
           "exercise": "Goblet Squat",
           "date": "2026-08-31",
@@ -6247,11 +6399,506 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "session_name": "Week 1 Monday \u2014 Lower Body \u2014 Quad-Focused Strength",
+      "source": "live_log",
+      "log": "logs/2026-11-30.md",
+      "timezone": "America/Phoenix",
+      "start_time": "09:23",
+      "end_time": "10:56",
+      "exercises": [
+        {
+          "name": "Walking Lunges",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 20,
+              "unit": "lb",
+              "reps": 18,
+              "notes": "per dumbbell, 18 per leg"
+            },
+            {
+              "set": 2,
+              "weight_lb": 20,
+              "unit": "lb",
+              "reps": 18,
+              "notes": "per dumbbell, 18 per leg"
+            },
+            {
+              "set": 3,
+              "weight_lb": 20,
+              "unit": "lb",
+              "reps": 18,
+              "notes": "per dumbbell, 18 per leg"
+            }
+          ]
+        },
+        {
+          "name": "Leg Press (quad-focus, low feet)",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 90,
+              "unit": "lb",
+              "reps": 15,
+              "notes": "quad-focus stance; track separately from 320 lb glute-focused press"
+            },
+            {
+              "set": 2,
+              "weight_lb": 90,
+              "unit": "lb",
+              "reps": 15,
+              "notes": "quad-focus stance"
+            }
+          ]
+        },
+        {
+          "name": "Single-Leg Hack Squat",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 0,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "sled only, no added weight"
+            },
+            {
+              "set": 2,
+              "weight_lb": 0,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "sled only, no added weight"
+            }
+          ]
+        },
+        {
+          "name": "Leg Extension",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 100,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "drop set 1, first drop"
+            },
+            {
+              "set": 2,
+              "weight_lb": 85,
+              "unit": "lb",
+              "reps": 4,
+              "notes": "drop set 1"
+            },
+            {
+              "set": 3,
+              "weight_lb": 70,
+              "unit": "lb",
+              "reps": 4,
+              "notes": "drop set 1"
+            },
+            {
+              "set": 4,
+              "weight_lb": 100,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "drop set 2, first drop"
+            },
+            {
+              "set": 5,
+              "weight_lb": 85,
+              "unit": "lb",
+              "reps": 5,
+              "notes": "drop set 2"
+            },
+            {
+              "set": 6,
+              "weight_lb": 70,
+              "unit": "lb",
+              "reps": 6,
+              "notes": "drop set 2"
+            }
+          ]
+        },
+        {
+          "name": "Lying Leg Curl (new setup)",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 40,
+              "unit": "lb",
+              "reps": 8,
+              "notes": "new setup, starting at 40 lb"
+            },
+            {
+              "set": 2,
+              "weight_lb": 40,
+              "unit": "lb",
+              "reps": 9,
+              "notes": "new setup"
+            }
+          ]
+        },
+        {
+          "name": "Back Extension",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 0,
+              "unit": "lb",
+              "reps": 30,
+              "notes": "bodyweight"
+            },
+            {
+              "set": 2,
+              "weight_lb": 25,
+              "unit": "lb",
+              "reps": 20
+            }
+          ]
+        },
+        {
+          "name": "Standing Calf Raise",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 150,
+              "unit": "lb",
+              "reps": 15,
+              "notes": "left ankle hurting; only one set done"
+            }
+          ]
+        },
+        {
+          "name": "Heels-Elevated Goblet Squat",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 50,
+              "unit": "lb",
+              "reps": 14,
+              "notes": "no pause at the bottom; back-squat swap"
+            },
+            {
+              "set": 2,
+              "weight_lb": 50,
+              "unit": "lb",
+              "reps": 9,
+              "notes": "pause at the bottom; back-squat swap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "session_name": "Week 1 Tuesday \u2014 Upper Body \u2014 Push, Shoulders & Arms (lifting + cardio)",
+      "source": "live_log",
+      "log": "logs/2026-12-01.md",
+      "timezone": "America/Phoenix",
+      "start_time": "09:32",
+      "exercises": [
+        {
+          "name": "Unassisted Pull-Up",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 0,
+              "unit": "lb",
+              "reps": 4,
+              "notes": "bodyweight, 1 min rest"
+            },
+            {
+              "set": 2,
+              "weight_lb": 0,
+              "unit": "lb",
+              "reps": 4,
+              "notes": "bodyweight, 1 min rest"
+            },
+            {
+              "set": 3,
+              "weight_lb": 0,
+              "unit": "lb",
+              "reps": 4,
+              "notes": "bodyweight, 1 min rest"
+            },
+            {
+              "set": 4,
+              "weight_lb": 0,
+              "unit": "lb",
+              "reps": 4,
+              "notes": "bodyweight, 1 min rest"
+            },
+            {
+              "set": 5,
+              "weight_lb": 0,
+              "unit": "lb",
+              "reps": 4,
+              "notes": "bodyweight, 1 min rest"
+            },
+            {
+              "set": 6,
+              "weight_lb": 0,
+              "unit": "lb",
+              "reps": 4,
+              "notes": "bodyweight, 1 min rest"
+            },
+            {
+              "set": 7,
+              "weight_lb": 0,
+              "unit": "lb",
+              "reps": 4,
+              "notes": "bodyweight, 1 min rest"
+            },
+            {
+              "set": 8,
+              "weight_lb": 0,
+              "unit": "lb",
+              "reps": 4,
+              "notes": "bodyweight, 1 min rest"
+            },
+            {
+              "set": 9,
+              "weight_lb": 0,
+              "unit": "lb",
+              "reps": 4,
+              "notes": "bodyweight, 1 min rest"
+            },
+            {
+              "set": 10,
+              "weight_lb": 0,
+              "unit": "lb",
+              "reps": 4,
+              "notes": "bodyweight, 1 min rest"
+            }
+          ]
+        },
+        {
+          "name": "Incline DB Bench Press (45\u00b0)",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 35,
+              "unit": "lb",
+              "reps": 5,
+              "notes": "per dumbbell; swapped from barbell bench / planned 60\u00b0"
+            },
+            {
+              "set": 2,
+              "weight_lb": 35,
+              "unit": "lb",
+              "reps": 5,
+              "notes": "per dumbbell"
+            },
+            {
+              "set": 3,
+              "weight_lb": 35,
+              "unit": "lb",
+              "reps": 4,
+              "notes": "per dumbbell"
+            }
+          ]
+        },
+        {
+          "name": "Heels-Elevated Squat",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 0,
+              "unit": "lb",
+              "reps": 25,
+              "notes": "bodyweight; paired with lying lateral raises"
+            },
+            {
+              "set": 2,
+              "weight_lb": 0,
+              "unit": "lb",
+              "reps": 25,
+              "notes": "bodyweight"
+            },
+            {
+              "set": 3,
+              "weight_lb": 0,
+              "unit": "lb",
+              "reps": 25,
+              "notes": "bodyweight"
+            }
+          ]
+        },
+        {
+          "name": "Lying Lateral Raise",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 12.5,
+              "unit": "lb",
+              "reps": 10,
+              "notes": "per dumbbell"
+            },
+            {
+              "set": 2,
+              "weight_lb": 12.5,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "per dumbbell"
+            },
+            {
+              "set": 3,
+              "weight_lb": 12.5,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "per dumbbell"
+            }
+          ]
+        },
+        {
+          "name": "Skull Crusher",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 30,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "logged as barbell"
+            },
+            {
+              "set": 2,
+              "weight_lb": 30,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "logged as barbell"
+            },
+            {
+              "set": 3,
+              "weight_lb": 30,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "implement unconfirmed: sets 1-2 said barbell; this set said dumbbell"
+            }
+          ]
+        },
+        {
+          "name": "DB Front Raise",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 12.5,
+              "unit": "lb",
+              "reps": 9,
+              "notes": "per dumbbell"
+            },
+            {
+              "set": 2,
+              "weight_lb": 12.5,
+              "unit": "lb",
+              "reps": 9,
+              "notes": "per dumbbell"
+            }
+          ]
+        },
+        {
+          "name": "Forward-Leaning Lateral Raise",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 12.5,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "per dumbbell; superset with bent-over rear delt raise"
+            },
+            {
+              "set": 2,
+              "weight_lb": 12.5,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "per dumbbell; superset with bent-over rear delt raise"
+            }
+          ]
+        },
+        {
+          "name": "Bent-Over DB Rear Delt Raise",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 12.5,
+              "unit": "lb",
+              "reps": 9,
+              "notes": "per dumbbell; superset with forward-leaning lateral raise"
+            },
+            {
+              "set": 2,
+              "weight_lb": 12.5,
+              "unit": "lb",
+              "reps": 12,
+              "notes": "per dumbbell; superset with forward-leaning lateral raise"
+            }
+          ]
+        },
+        {
+          "name": "Triceps Extension",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 27.5,
+              "unit": "lb",
+              "reps": 12
+            },
+            {
+              "set": 2,
+              "weight_lb": 27.5,
+              "unit": "lb",
+              "reps": 12
+            },
+            {
+              "set": 3,
+              "weight_lb": 27.5,
+              "unit": "lb",
+              "reps": 12
+            },
+            {
+              "set": 4,
+              "weight_lb": 27.5,
+              "unit": "lb",
+              "reps": 10,
+              "notes": "unconfirmed: heard 'ten minutes', assumed 10 reps"
+            }
+          ]
+        },
+        {
+          "name": "Wide-Grip Rear Delt Raise",
+          "sets": [
+            {
+              "set": 1,
+              "weight_lb": 10,
+              "unit": "lb",
+              "reps": 22,
+              "notes": "wide grip"
+            },
+            {
+              "set": 2,
+              "weight_lb": 10,
+              "unit": "lb",
+              "reps": 22,
+              "notes": "wide grip"
+            }
+          ]
+        },
+        {
+          "name": "Treadmill Walk",
+          "sets": [
+            {
+              "set": 1,
+              "duration_min": 20,
+              "notes": "after lifting; reported at 16:17; treadmill walking, not a stair stepper"
+            }
+          ]
+        }
+      ]
     }
   ],
   "weekly_reviews": [],
   "missed_sessions": [],
-  "notes": "Working weights start empty. After each session, log actual loads, reps, and RPE, then update the matching working_weights entry. Add a personal_records object when a reported set is a best-to-date for that lift and rep range. Do not invent loads. preferred_start_date is Monday, November 30, 2026 in America/Phoenix so the weekly calendar lines up. Split: Mon quad squat, Tue upper push, Wed posterior hinge, Thu back/pull, Fri full lower and core. TrainHeroic history imported 2026-11-25 (729 logged sessions, 2022-01-03 to 2026-11-26). Use imported working weights as Week 1 starting references and adjust to the prescribed RPE. Logged 2026-11-28 Saturday preview (lifting + cardio) before the mesocycle start date; status remains ready_to_start.",
+  "notes": "Working weights start empty. After each session, log actual loads, reps, and RPE, then update the matching working_weights entry. Add a personal_records object when a reported set is a best-to-date for that lift and rep range. Do not invent loads. Mesocycle 1 started Monday, November 30, 2026 in America/Phoenix (Week 1, in progress). Split: Mon quad squat, Tue upper push, Wed posterior hinge, Thu back/pull, Fri full lower and core. TrainHeroic history imported 2026-11-25 (729 logged sessions, 2022-01-03 to 2026-11-26). Use imported working weights as Week 1 starting references and adjust to the prescribed RPE. Logged 2026-11-28 Saturday preview (lifting + cardio) before the mesocycle start date. Logged 2026-11-30 Week 1 Monday (quad-focused lower; back squat swapped to heels-elevated goblet squat) and 2026-12-01 Week 1 Tuesday (upper push; barbell bench swapped to 45\u00b0 incline DB press, plus 20-minute treadmill walk). Do not lower main-lift working weights from variation or stance changes: 320 lb leg press remains the glute-focused baseline (quad-focus low-feet press is a separate lift at 90 lb); lying leg curl new setup (40 lb) is tracked separately from the seated curl working weight; 45\u00b0 incline DB press (35 lb DBs) is tracked separately from the 60\u00b0 incline 30x12 working weight.",
   "trainheroic_import": {
     "imported_on": "2026-11-25",
     "timezone": "America/Phoenix",
