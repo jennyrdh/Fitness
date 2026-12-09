@@ -9,8 +9,8 @@
   "start_date": "2026-11-30",
   "preferred_start_date": "2026-11-30",
   "current_week": 2,
-  "current_day": "tuesday",
-  "last_completed_date": "2026-12-07",
+  "current_day": "wednesday",
+  "last_completed_date": "2026-12-08",
   "schedule": {
     "monday": {
       "id": "lower_quad",
@@ -362,7 +362,7 @@
       "reps": 5,
       "rpe": null,
       "unit": "lb",
-      "notes": "Establish in Week 1 Tuesday primary. Imported from TrainHeroic: Flat BB Press on 2025-04-29 (65x5, 65x5). Last logged 2025-04-29 \u2014 treat as a starting reference, not a current max. Re-establish in Week 1. Week 1 Tuesday (2026-12-01) swapped to 45\u00b0 incline DB bench press (35x5, 35x5, 35x4 per dumbbell). Do not lower or replace this 65x5 barbell-bench reference from that variation.",
+      "notes": "Establish in Week 1 Tuesday primary. Imported from TrainHeroic: Flat BB Press on 2025-04-29 (65x5, 65x5). Last logged 2025-04-29 \u2014 treat as a starting reference, not a current max. Re-establish in Week 1. Week 1 Tuesday (2026-12-01) swapped to 45\u00b0 incline DB bench press (35x5, 35x5, 35x4 per dumbbell). Do not lower or replace this 65x5 barbell-bench reference from that variation. Week 2 Tuesday (2026-12-08): the programmed bench/chest-press slot was filled by an Incline DB Press on a ~75\u00b0 Bench 30x10, 35x7, 35x6 (per dumbbell), the day\u2019s only incline press. Not used to replace this 65x5 barbell-bench reference.",
       "source_exercise": "Flat BB Press",
       "source_date": "2025-04-29",
       "source_workout": "Upper 1: Benchmark Twain \ud83d\udcda",
@@ -378,6 +378,14 @@
         "e1rm_lb": 84.5
       },
       "related_lifts": [
+        {
+          "date": "2026-12-08",
+          "exercise": "Incline DB Press on a ~75\u00b0 Bench",
+          "notes": "Load per dumbbell. Filled the programmed bench/chest-press slot on Week 2 Tuesday. Tracked separately from the 60\u00b0 incline DB press 30x12 and the barbell overhead press 65x5. Not used to replace this 65x5 barbell-bench reference.",
+          "reps": 7,
+          "sets": "30x10, 35x7, 35x6",
+          "weight_lb": 35
+        },
         {
           "exercise": "Incline DB Bench Press (45\u00b0)",
           "date": "2026-12-01",
@@ -408,7 +416,7 @@
       "reps": 5,
       "rpe": null,
       "unit": "lb",
-      "notes": "Tuesday secondary. Note DB vs barbell, and if DB, load per hand. Barbell working weight remains Barbell Overhead Press 65x5 (2026-09-18). Latest related session on 2026-12-04: 60\u00b0 DB Shoulder Press 30x5, 30x8 (per dumbbell), logged on a short Friday upper-body session. Not used to replace the barbell 65x5 working weight. Prior related session on 2026-11-28: DB Shoulder Press 25x12, 25x12 (per dumbbell).",
+      "notes": "Tuesday secondary. Note DB vs barbell, and if DB, load per hand. Barbell working weight remains Barbell Overhead Press 65x5 (2026-09-18). Latest related session on 2026-12-04: 60\u00b0 DB Shoulder Press 30x5, 30x8 (per dumbbell), logged on a short Friday upper-body session. Not used to replace the barbell 65x5 working weight. Prior related session on 2026-11-28: DB Shoulder Press 25x12, 25x12 (per dumbbell). Related 2026-12-08 Week 2 Tuesday: Incline DB Press on a ~75\u00b0 Bench 30x10, 35x7, 35x6 (per dumbbell); 35x7 is a new heaviest DB shoulder press. Tracked as its own lift, separate from the 60\u00b0 incline DB press 30x12 and the barbell overhead press 65x5. This was the day\u2019s only incline press; the 45\u00b0 incline press was skipped by choice.",
       "source_exercise": "Barbell Overhead Press",
       "source_date": "2026-09-18",
       "source_workout": "Upper 2: Sup Dog\u00a0\ud83d\udc4b\ud83c\udffd",
@@ -424,6 +432,14 @@
         "e1rm_lb": 80.2
       },
       "related_lifts": [
+        {
+          "date": "2026-12-08",
+          "exercise": "Incline DB Press on a ~75\u00b0 Bench",
+          "notes": "Load per dumbbell. Logged at first as DB Shoulder Press, then corrected to an incline press on a bench set to about 75\u00b0 (referred to as the 60\u00b0 press). 35x7 is a new heaviest DB shoulder press. Tracked as its own lift, separate from the 60\u00b0 incline DB press 30x12 and the barbell overhead press 65x5. This was the day\u2019s only incline press; the 45\u00b0 incline press was skipped by choice.",
+          "reps": 7,
+          "sets": "30x10, 35x7, 35x6",
+          "weight_lb": 35
+        },
         {
           "date": "2026-12-04",
           "exercise": "60\u00b0 DB Shoulder Press",
@@ -455,7 +471,7 @@
       "reps": 12,
       "rpe": null,
       "unit": "lb",
-      "notes": "Tuesday accessory. Load per dumbbell if applicable. Imported from TrainHeroic: Incline DB Press (60 degree) on 2026-11-24 (30x10, 30x12). Latest related session on 2026-12-01: Incline DB Bench Press (45\u00b0) 35x5, 35x5, 35x4 (per dumbbell), also used as the Tuesday primary swap. A 2026-12-04 60\u00b0 DB Shoulder Press (30x5, 30x8 per dumbbell) is a different lift and was not used to replace this 60\u00b0 30x12 working weight. Related 2026-12-05 Saturday full-body session: 45\u00b0 Incline DB Press 35x6, 35x8, 35x6 (per dumbbell), alternated with goblet squats. 35x8 is more reps at 35 lb than 2026-12-01 (35x5, 35x5, 35x4). Not used to replace the 60\u00b0 incline DB press 30x12 working weight.",
+      "notes": "Tuesday accessory. Load per dumbbell if applicable. Imported from TrainHeroic: Incline DB Press (60 degree) on 2026-11-24 (30x10, 30x12). Latest related session on 2026-12-01: Incline DB Bench Press (45\u00b0) 35x5, 35x5, 35x4 (per dumbbell), also used as the Tuesday primary swap. A 2026-12-04 60\u00b0 DB Shoulder Press (30x5, 30x8 per dumbbell) is a different lift and was not used to replace this 60\u00b0 30x12 working weight. Related 2026-12-05 Saturday full-body session: 45\u00b0 Incline DB Press 35x6, 35x8, 35x6 (per dumbbell), alternated with goblet squats. 35x8 is more reps at 35 lb than 2026-12-01 (35x5, 35x5, 35x4). Not used to replace the 60\u00b0 incline DB press 30x12 working weight. Related 2026-12-08 Week 2 Tuesday: Incline DB Press on a ~75\u00b0 Bench 30x10, 35x7, 35x6 (per dumbbell); 35x7 is a new heaviest DB shoulder press. Tracked as its own lift, separate from the 60\u00b0 incline DB press 30x12 and the barbell overhead press 65x5. This was the day\u2019s only incline press; the 45\u00b0 incline press was skipped by choice.",
       "source_exercise": "Incline DB Press (60 degree)",
       "source_date": "2026-11-24",
       "source_workout": "Upper 1: Delta force \ud83e\ude96",
@@ -471,6 +487,14 @@
         "e1rm_lb": 45.5
       },
       "related_lifts": [
+        {
+          "date": "2026-12-08",
+          "exercise": "Incline DB Press on a ~75\u00b0 Bench",
+          "notes": "Load per dumbbell. Logged at first as DB Shoulder Press, then corrected to an incline press on a bench set to about 75\u00b0 (referred to as the 60\u00b0 press). 35x7 is a new heaviest DB shoulder press. Tracked as its own lift, separate from the 60\u00b0 incline DB press 30x12 and the barbell overhead press 65x5. This was the day\u2019s only incline press; the 45\u00b0 incline press was skipped by choice.",
+          "reps": 7,
+          "sets": "30x10, 35x7, 35x6",
+          "weight_lb": 35
+        },
         {
           "date": "2026-12-05",
           "exercise": "Incline DB Bench Press (45\u00b0)",
@@ -510,7 +534,7 @@
       "reps": 12,
       "rpe": null,
       "unit": "lb",
-      "notes": "Tuesday accessory. Load per dumbbell. Updated from 2026-11-28 Lying Lateral Raise (10x12, 10x15, 12.5x12). Latest session on 2026-12-01: Lying Lateral Raise 12.5x10, 12.5x12, 12.5x12, plus Forward-Leaning Lateral Raise 12.5x12, 12.5x12. Stay at 12.5 lb until 15 clean reps. Prior TrainHeroic baseline was SA behind the back lateral raise on 2026-11-20 (10x10, 10x12). All-time best remains 22.5x8 on 2026-08-18. Related 2026-12-05 tri-set Lateral Raise 10 lb DBs x 12 for 3 rounds (36 total reps per round, assumed 12 each), and a superset of Front Raise 10 lb DBs x 12.",
+      "notes": "Tuesday accessory. Load per dumbbell. Updated from 2026-11-28 Lying Lateral Raise (10x12, 10x15, 12.5x12). Latest session on 2026-12-01: Lying Lateral Raise 12.5x10, 12.5x12, 12.5x12, plus Forward-Leaning Lateral Raise 12.5x12, 12.5x12. Stay at 12.5 lb until 15 clean reps. Prior TrainHeroic baseline was SA behind the back lateral raise on 2026-11-20 (10x10, 10x12). All-time best remains 22.5x8 on 2026-08-18. Related 2026-12-05 tri-set Lateral Raise 10 lb DBs x 12 for 3 rounds (36 total reps per round, assumed 12 each), and a superset of Front Raise 10 lb DBs x 12. Related 2026-12-08 Week 2 Tuesday: DB Lateral Raise 12.5x15, 12.5x15 (set 2 standing), which reaches the 15-rep target at 12.5 lb; next target 15 lb (working weight left at 12.5x12 until the 15 lb work is logged). Also Lying Lateral Raise 12.5x10, 12.5x10, and Front Raise 12.5x10, 12.5x10, 12.5x10 (heard \u201cforward raise,\u201d assumed front raise).",
       "source_exercise": "Lying Lateral Raise",
       "source_date": "2026-11-28",
       "source_workout": "Saturday preview \u2014 lifting + cardio",
@@ -526,6 +550,30 @@
         "e1rm_lb": 28.5
       },
       "related_lifts": [
+        {
+          "date": "2026-12-08",
+          "exercise": "DB Lateral Raise",
+          "notes": "Load per dumbbell. Set 1 position unconfirmed; set 2 standing. 12.5x15 for 2 sets reaches the 15-rep target at 12.5 lb. Next target: 15 lb.",
+          "reps": 15,
+          "sets": "12.5x15, 12.5x15 (standing)",
+          "weight_lb": 12.5
+        },
+        {
+          "date": "2026-12-08",
+          "exercise": "Lying Lateral Raise",
+          "notes": "Load per dumbbell. Not used to replace the 12.5x12 working weight.",
+          "reps": 10,
+          "sets": "12.5x10, 12.5x10",
+          "weight_lb": 12.5
+        },
+        {
+          "date": "2026-12-08",
+          "exercise": "DB Upright Row",
+          "notes": "Load per dumbbell. Climbed to 25x10. Earlier recorded upright row: one set of 45 lb DB x 8 (2026-12-02). Not used to replace the 12.5x12 lateral-raise working weight.",
+          "reps": 10,
+          "sets": "12.5x20, 20x15, 25x8, 25x10",
+          "weight_lb": 25
+        },
         {
           "date": "2026-12-05",
           "exercise": "Lateral Raise (tri-set)",
@@ -572,7 +620,7 @@
       "reps": 12,
       "rpe": null,
       "unit": "lb",
-      "notes": "Tuesday accessory. Imported from TrainHeroic: OH Tricep Ext (DB) on 2026-10-02 (30x10, 30x12). Latest session on 2026-12-01: skull crushers 30x12, 30x12, 30x12 (sets 1\u20132 logged as barbell; set 3 implement unconfirmed, barbell vs dumbbell). A lighter variation the same day was Triceps Extension 27.5x12, 27.5x12, 27.5x12, 27.5x10 (set 4 reps unconfirmed; live log sounded like \u201cten minutes,\u201d assumed 10 reps). A more recent but lighter variation on 2026-11-28 was Lying DB Skull Crusher (10x15, 15x11, 15x12). Neither variation was used to replace this 30x12 working weight.",
+      "notes": "Tuesday accessory. Imported from TrainHeroic: OH Tricep Ext (DB) on 2026-10-02 (30x10, 30x12). Latest session on 2026-12-01: skull crushers 30x12, 30x12, 30x12 (sets 1\u20132 logged as barbell; set 3 implement unconfirmed, barbell vs dumbbell). A lighter variation the same day was Triceps Extension 27.5x12, 27.5x12, 27.5x12, 27.5x10 (set 4 reps unconfirmed; live log sounded like \u201cten minutes,\u201d assumed 10 reps). A more recent but lighter variation on 2026-11-28 was Lying DB Skull Crusher (10x15, 15x11, 15x12). Neither variation was used to replace this 30x12 working weight. Related 2026-12-08: Skull Crusher (DB) 12.5x15, 12.5x15, 12.5x20, and Overhead Triceps Extension 27.5x11 x 2 (set 1 weight assumed 27.5). Neither is used to lower this 30x12 working weight.",
       "source_exercise": "OH Tricep Ext (DB)",
       "source_date": "2026-10-02",
       "source_workout": "Upper 2: Pull over\ud83d\udea8",
@@ -594,6 +642,22 @@
         "e1rm_lb": 53.8
       },
       "related_lifts": [
+        {
+          "date": "2026-12-08",
+          "exercise": "Skull Crusher (DB)",
+          "notes": "Load per dumbbell. Lighter than the 30x12 working weight; not used to lower it.",
+          "reps": 20,
+          "sets": "12.5x15, 12.5x15, 12.5x20",
+          "weight_lb": 12.5
+        },
+        {
+          "date": "2026-12-08",
+          "exercise": "Overhead Triceps Extension",
+          "notes": "Two sets x 11; set 1 weight not given, assumed 27.5 lb (same as set 2). Likely cable. Not used to lower the 30x12 working weight.",
+          "reps": 11,
+          "sets": "27.5x11 (assumed), 27.5x11",
+          "weight_lb": 27.5
+        },
         {
           "exercise": "Skull Crusher",
           "date": "2026-12-01",
@@ -618,7 +682,7 @@
       "reps": 12,
       "rpe": null,
       "unit": "lb",
-      "notes": "Tuesday finisher. Updated from 2026-12-04 two-hand Triceps Pushdown (27.5x12, 31x12, 31x12) on a short Friday upper-body session. Working weight is now 31x12, up from 31x9 (2026-11-24). Related 2026-11-28 Single-Arm Tricep Pushdown 9x10, 9x12 (per arm) is not comparable to the two-hand stack. Related 2026-12-05: tri-set triceps kickbacks with 10 lb DBs x 12 for 3 rounds, and Single-Arm Triceps Kickback 9 lb x 12 / arm (9 lb as heard, weight unconfirmed). Not used to replace the 31x12 working weight.",
+      "notes": "Tuesday finisher. Updated from 2026-12-04 two-hand Triceps Pushdown (27.5x12, 31x12, 31x12) on a short Friday upper-body session. Working weight is now 31x12, up from 31x9 (2026-11-24). Related 2026-11-28 Single-Arm Tricep Pushdown 9x10, 9x12 (per arm) is not comparable to the two-hand stack. Related 2026-12-05: tri-set triceps kickbacks with 10 lb DBs x 12 for 3 rounds, and Single-Arm Triceps Kickback 9 lb x 12 / arm (9 lb as heard, weight unconfirmed). Not used to replace the 31x12 working weight. Related 2026-12-08: Triceps Pushdown 27.5x12 x 2 and Triceps Push-Up bodyweight x 10, x 6. Neither is used to lower this 31x12 working weight.",
       "source_exercise": "Triceps Pushdown",
       "source_date": "2026-12-04",
       "source_workout": "Week 1 Friday \u2014 Upper Body (partial)",
@@ -634,6 +698,22 @@
         "e1rm_lb": 53.8
       },
       "related_lifts": [
+        {
+          "date": "2026-12-08",
+          "exercise": "Triceps Pushdown (cable)",
+          "notes": "Two sets. A set of 6 first logged here was corrected to a triceps push-up. Lighter than the 31x12 working weight; not used to lower it.",
+          "reps": 12,
+          "sets": "27.5x12, 27.5x12",
+          "weight_lb": 27.5
+        },
+        {
+          "date": "2026-12-08",
+          "exercise": "Triceps Push-Up",
+          "notes": "Bodyweight. Set 2 was first logged as a pushdown, corrected to push-up. Above the prior triceps push-up set of 5 (2026-12-05).",
+          "reps": 10,
+          "sets": "BWx10, BWx6",
+          "weight_lb": 0
+        },
         {
           "date": "2026-12-05",
           "exercise": "Single-Arm Triceps Kickback",
@@ -879,7 +959,7 @@
       "reps": 10,
       "rpe": null,
       "unit": "lb",
-      "notes": "Thursday secondary. Use BW, BW plus added load, or pulldown stack. Note which variation. Imported from TrainHeroic: Close Grip Pulldown on 2026-11-20 (78x10, 85x10). Latest related sessions: 2026-12-02 Unassisted Pull-Up 2 sets x 5 bodyweight; 2026-12-01 Unassisted Pull-Up, 10 sets x 4 reps bodyweight with 1 minute rest. Not used to replace the 85x10 pulldown working weight. Latest related session on 2026-12-05: Unassisted Pull-Up bodyweight x9, x5 (second set heard as \u201cfixed rep,\u201d logged as 5). 9 is the best unassisted set of this block, one short of the 10-rep goal; the TrainHeroic single-set best remains 10 (2025-09-16). Not used to replace the 85x10 pulldown working weight.",
+      "notes": "Thursday secondary. Use BW, BW plus added load, or pulldown stack. Note which variation. Imported from TrainHeroic: Close Grip Pulldown on 2026-11-20 (78x10, 85x10). Latest related sessions: 2026-12-02 Unassisted Pull-Up 2 sets x 5 bodyweight; 2026-12-01 Unassisted Pull-Up, 10 sets x 4 reps bodyweight with 1 minute rest. Not used to replace the 85x10 pulldown working weight. Latest related session on 2026-12-05: Unassisted Pull-Up bodyweight x9, x5 (second set heard as \u201cfixed rep,\u201d logged as 5). 9 is the best unassisted set of this block, one short of the 10-rep goal; the TrainHeroic single-set best remains 10 (2025-09-16). Not used to replace the 85x10 pulldown working weight. Related 2026-12-08: Chin-Up (unassisted) bodyweight x 6, one set. The unassisted pull-up best of this block remains 9 (2026-12-05). Not used to replace the 85x10 pulldown working weight.",
       "source_exercise": "Close Grip Pulldown",
       "source_date": "2026-11-20",
       "source_workout": "Upper 2: \ud83d\udd28 Hammer time",
@@ -904,6 +984,14 @@
         "e1rm_lb": 160.3
       },
       "related_lifts": [
+        {
+          "date": "2026-12-08",
+          "exercise": "Chin-Up (unassisted)",
+          "notes": "One set, bodyweight; heard as chin-up, assumed chin-up. Logged on Week 2 Tuesday. The unassisted pull-up best of this block remains 9 (2026-12-05); goal 10 unassisted reps. Not used to replace the 85x10 pulldown working weight.",
+          "reps": 6,
+          "sets": "BWx6",
+          "weight_lb": 0
+        },
         {
           "date": "2026-12-05",
           "exercise": "Unassisted Pull-Up",
@@ -1019,7 +1107,7 @@
       "reps": 15,
       "rpe": null,
       "unit": "lb",
-      "notes": "Thursday accessory. Working weight remains Rear Delt Cable Fly 7.5x15 (2026-10-27) because pec-deck and dumbbell loads are not interchangeable with the cable stack. Latest related sessions on 2026-12-04: Rear Pec Deck 40x10 (quality set); 55x5 partial (half) reps with a long hold at the end; and a 6-rep set with weight assumed 55 lb, unconfirmed (possibly a correction to the prior set). Partials and the unconfirmed 6-rep set do not set a working weight. Related 2026-12-02 Behind-the-Back Barbell Rear Delt Raise 20x12 (1 set). Prior 2026-12-01: Bent-Over DB Rear Delt Raise 12.5x9, 12.5x12; Wide-Grip Rear Delt Raise 10x22, 10x22. Prior 2026-11-28: Rear Delt Pec Deck 40x12, 40x15, 45x18 (next: 50 lb); Bent-Over DB Rear Delt Raise 10x20, 10x15. Related 2026-12-05 tri-set Bent-Over Rear Delt Raise 10 lb DBs x 12 for 3 rounds (assumed 12 each).",
+      "notes": "Thursday accessory. Working weight remains Rear Delt Cable Fly 7.5x15 (2026-10-27) because pec-deck and dumbbell loads are not interchangeable with the cable stack. Latest related sessions on 2026-12-04: Rear Pec Deck 40x10 (quality set); 55x5 partial (half) reps with a long hold at the end; and a 6-rep set with weight assumed 55 lb, unconfirmed (possibly a correction to the prior set). Partials and the unconfirmed 6-rep set do not set a working weight. Related 2026-12-02 Behind-the-Back Barbell Rear Delt Raise 20x12 (1 set). Prior 2026-12-01: Bent-Over DB Rear Delt Raise 12.5x9, 12.5x12; Wide-Grip Rear Delt Raise 10x22, 10x22. Prior 2026-11-28: Rear Delt Pec Deck 40x12, 40x15, 45x18 (next: 50 lb); Bent-Over DB Rear Delt Raise 10x20, 10x15. Related 2026-12-05 tri-set Bent-Over Rear Delt Raise 10 lb DBs x 12 for 3 rounds (assumed 12 each). Related 2026-12-08: Bent-Over DB Rear Delt Raise 12.5x15, 12.5x20, 12.5x15 slow (set 3 weight assumed 12.5); 12.5x20 beats 12.5x12 (2026-12-01). Also Rear Delt Row (row machine) 22x10, 22x10 (overhand grip assumed). Neither is used to replace the 7.5x15 cable-fly working weight.",
       "source_exercise": "Rear Delt Cable Fly (+SA Version)",
       "source_date": "2026-10-27",
       "source_workout": "Upper 1: Delta force \ud83e\ude96",
@@ -1035,6 +1123,22 @@
         "e1rm_lb": 56.0
       },
       "related_lifts": [
+        {
+          "date": "2026-12-08",
+          "exercise": "Bent-Over DB Rear Delt Raise",
+          "notes": "Load per dumbbell. Set 3 slow tempo, weight assumed 12.5 lb. 12.5x20 beats 12.5x12 (2026-12-01). Not interchangeable with the 7.5x15 cable-fly working weight.",
+          "reps": 20,
+          "sets": "12.5x15, 12.5x20, 12.5x15 (slow)",
+          "weight_lb": 12.5
+        },
+        {
+          "date": "2026-12-08",
+          "exercise": "Rear Delt Row (row machine)",
+          "notes": "Overhand grip assumed. Not interchangeable with the 7.5x15 cable-fly working weight.",
+          "reps": 10,
+          "sets": "22x10, 22x10",
+          "weight_lb": 22
+        },
         {
           "date": "2026-12-05",
           "exercise": "Bent-Over DB Rear Delt Raise (tri-set)",
@@ -1098,7 +1202,7 @@
       "reps": 15,
       "rpe": null,
       "unit": "lb",
-      "notes": "Thursday accessory. Load per dumbbell. Updated from 2026-11-28 DB Hammer Curl (10x30, 17.5x15). Next time try 20 lb for 10\u201312 reps. Prior TrainHeroic baseline was Incline DB Curls on 2026-11-24 (12.5x13, 15x9, 15x8). Related 2026-12-05 DB Biceps Curl 10 lb DBs x 15 (1 set).",
+      "notes": "Thursday accessory. Load per dumbbell. Updated from 2026-11-28 DB Hammer Curl (10x30, 17.5x15). Next time try 20 lb for 10\u201312 reps. Prior TrainHeroic baseline was Incline DB Curls on 2026-11-24 (12.5x13, 15x9, 15x8). Related 2026-12-05 DB Biceps Curl 10 lb DBs x 15 (1 set). Related 2026-12-08: DB Hammer Curl 25 lb DBs x 4 for 2 sets, heavier but lower-rep. Not used to replace the 17.5x15 working weight.",
       "source_exercise": "DB Hammer Curl",
       "source_date": "2026-11-28",
       "source_workout": "Saturday preview \u2014 lifting + cardio",
@@ -1114,6 +1218,14 @@
         "e1rm_lb": 36.0
       },
       "related_lifts": [
+        {
+          "date": "2026-12-08",
+          "exercise": "DB Hammer Curl",
+          "notes": "Load per dumbbell. Heavier but lower-rep than the 17.5x15 working weight; recorded as a related heavy set. Not used to replace 17.5x15.",
+          "reps": 4,
+          "sets": "25x4, 25x4",
+          "weight_lb": 25
+        },
         {
           "date": "2026-12-05",
           "exercise": "DB Biceps Curl",
@@ -8300,11 +8412,312 @@
       "source": "live_log",
       "start_time": "09:12",
       "timezone": "America/Phoenix"
+    },
+    {
+      "date": "2026-12-08",
+      "end_time": "10:34",
+      "exercises": [
+        {
+          "name": "Incline DB Press on a ~75\u00b0 Bench",
+          "sets": [
+            {
+              "notes": "per dumbbell; 2 min rest; logged at first as DB Shoulder Press, corrected to an incline press on a ~75\u00b0 bench",
+              "reps": 10,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 30
+            },
+            {
+              "notes": "per dumbbell; 2 min rest; new heaviest DB shoulder press",
+              "reps": 7,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 35
+            },
+            {
+              "notes": "per dumbbell",
+              "reps": 6,
+              "set": 3,
+              "unit": "lb",
+              "weight_lb": 35
+            }
+          ]
+        },
+        {
+          "name": "DB Lateral Raise",
+          "sets": [
+            {
+              "notes": "per dumbbell; position unconfirmed (standing?)",
+              "reps": 15,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 12.5
+            },
+            {
+              "notes": "per dumbbell; standing; 12.5x15 reaches the 15-rep target at 12.5 lb",
+              "reps": 15,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 12.5
+            }
+          ]
+        },
+        {
+          "name": "Lying Lateral Raise",
+          "sets": [
+            {
+              "notes": "per dumbbell",
+              "reps": 10,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 12.5
+            },
+            {
+              "notes": "per dumbbell",
+              "reps": 10,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 12.5
+            }
+          ]
+        },
+        {
+          "name": "Front Raise",
+          "sets": [
+            {
+              "notes": "per dumbbell; heard \u201cforward raise,\u201d assumed front raise",
+              "reps": 10,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 12.5
+            },
+            {
+              "notes": "per dumbbell; heard \u201cforward raise,\u201d assumed front raise",
+              "reps": 10,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 12.5
+            },
+            {
+              "notes": "per dumbbell; heard \u201cforward raise,\u201d assumed front raise",
+              "reps": 10,
+              "set": 3,
+              "unit": "lb",
+              "weight_lb": 12.5
+            }
+          ]
+        },
+        {
+          "name": "Skull Crusher (DB)",
+          "sets": [
+            {
+              "notes": "per dumbbell",
+              "reps": 15,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 12.5
+            },
+            {
+              "notes": "per dumbbell",
+              "reps": 15,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 12.5
+            },
+            {
+              "notes": "per dumbbell",
+              "reps": 20,
+              "set": 3,
+              "unit": "lb",
+              "weight_lb": 12.5
+            }
+          ]
+        },
+        {
+          "name": "Bent-Over DB Rear Delt Raise",
+          "sets": [
+            {
+              "notes": "per dumbbell",
+              "reps": 15,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 12.5
+            },
+            {
+              "notes": "per dumbbell; beats 12.5x12 (2026-12-01)",
+              "reps": 20,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 12.5
+            },
+            {
+              "notes": "per dumbbell; slow tempo; weight assumed 12.5 lb",
+              "reps": 15,
+              "set": 3,
+              "unit": "lb",
+              "weight_lb": 12.5
+            }
+          ]
+        },
+        {
+          "name": "DB Upright Row",
+          "sets": [
+            {
+              "notes": "per dumbbell",
+              "reps": 20,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 12.5
+            },
+            {
+              "notes": "per dumbbell",
+              "reps": 15,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 20
+            },
+            {
+              "notes": "per dumbbell assumed",
+              "reps": 8,
+              "set": 3,
+              "unit": "lb",
+              "weight_lb": 25
+            },
+            {
+              "notes": "per dumbbell",
+              "reps": 10,
+              "set": 4,
+              "unit": "lb",
+              "weight_lb": 25
+            }
+          ]
+        },
+        {
+          "name": "DB Hammer Curl",
+          "sets": [
+            {
+              "notes": "per dumbbell",
+              "reps": 4,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 25
+            },
+            {
+              "notes": "per dumbbell; logged as a new set",
+              "reps": 4,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 25
+            }
+          ]
+        },
+        {
+          "name": "Triceps Push-Up",
+          "sets": [
+            {
+              "notes": "bodyweight",
+              "reps": 10,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 0
+            },
+            {
+              "notes": "bodyweight; first logged as a pushdown, corrected to push-up",
+              "reps": 6,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 0
+            }
+          ]
+        },
+        {
+          "name": "Rear Delt Row (row machine)",
+          "sets": [
+            {
+              "notes": "overhand grip assumed",
+              "reps": 10,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 22
+            },
+            {
+              "notes": "overhand grip assumed",
+              "reps": 10,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 22
+            }
+          ]
+        },
+        {
+          "name": "Triceps Pushdown (cable)",
+          "sets": [
+            {
+              "reps": 12,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 27.5
+            },
+            {
+              "reps": 12,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 27.5
+            }
+          ]
+        },
+        {
+          "name": "Overhead Triceps Extension",
+          "sets": [
+            {
+              "notes": "weight assumed 27.5 lb, same as set 2",
+              "reps": 11,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 27.5
+            },
+            {
+              "notes": "likely cable",
+              "reps": 11,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 27.5
+            }
+          ]
+        },
+        {
+          "name": "Chin-Up (unassisted)",
+          "sets": [
+            {
+              "notes": "bodyweight; assumed chin-up",
+              "reps": 6,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 0
+            }
+          ]
+        },
+        {
+          "name": "Treadmill Walk",
+          "sets": [
+            {
+              "duration_min": 30,
+              "notes": "recovery / conditioning; logged at 12:11",
+              "set": 1
+            }
+          ]
+        }
+      ],
+      "log": "logs/2026-12-08.md",
+      "session_name": "Week 2 Tuesday \u2014 Upper Body \u2014 Push, Shoulders & Arms (one incline DB press on a ~75\u00b0 bench), plus cardio",
+      "source": "live_log",
+      "start_time": "09:16",
+      "timezone": "America/Phoenix"
     }
   ],
   "weekly_reviews": [],
   "missed_sessions": [],
-  "notes": "Working weights start empty. After each session, log actual loads, reps, and RPE, then update the matching working_weights entry. Add a personal_records object when a reported set is a best-to-date for that lift and rep range. Do not invent loads. Mesocycle 1 started Monday, November 30, 2026 in America/Phoenix (Week 1, in progress). Split: Mon quad squat, Tue upper push, Wed posterior hinge, Thu back/pull, Fri full lower and core. TrainHeroic history imported 2026-11-25 (729 logged sessions, 2022-01-03 to 2026-11-26). Use imported working weights as Week 1 starting references and adjust to the prescribed RPE. Logged 2026-11-28 Saturday preview (lifting + cardio) before the mesocycle start date. Logged 2026-11-30 Week 1 Monday (quad-focused lower; back squat swapped to heels-elevated goblet squat) and 2026-12-01 Week 1 Tuesday (upper push; barbell bench swapped to 45\u00b0 incline DB press, plus 20-minute treadmill walk). Logged 2026-12-02 Week 1 Wednesday as a functional full-body session (switched from posterior chain), including a 30-minute treadmill walk and 22 minutes of sauna. Logged 2026-12-03 Week 1 Thursday as a lower-body posterior-chain session (switched from Back & Pull); Romanian deadlift working weight updated to 135x8 (from 135x6), plus 22 minutes of sauna. Logged 2026-12-04 Week 1 Friday as a partial upper-body session (switched from Lower Full & Core); session stopped early because she was not feeling well; triceps pushdown working weight updated to 31x12 (from 31x9); plus a 10-minute walk and 10 minutes on the stair stepper. Do not lower main-lift working weights from variation or stance changes: 320 lb leg press remains the glute-focused baseline (quad-focus low-feet press is a separate lift at 90 lb; the 2026-12-03 135x12 glute-focused leg press is also a separate variation); lying leg curl new setup (40 lb) is tracked separately from the seated curl working weight; 45\u00b0 incline DB press (35 lb DBs) and the 2026-12-04 60\u00b0 DB shoulder press (30 lb DBs) are tracked separately from the 60\u00b0 incline 30x12 working weight; partial or incomplete sets (2026-12-04 chest-supported row at 45 lb, rear pec deck 55 lb half reps) do not set working weights. Logged 2026-12-05 Week 1 Saturday as a full-body session (switched from Optional Cardio), including unassisted pull-ups 9 and 5, 45\u00b0 incline DB press 35x6/8/6, goblet squat 50x15, single-leg RDL 50x12 / leg for 3 sets (working weight updated from 35x8), and a 30-minute treadmill walk. Logged 2026-12-07 Week 2 Monday (quad-focused lower; back squat swapped to goblet squats 55x12 x2 and hack squats): quad-focus leg press baseline raised to 115 lb (115x12, 115x13), leg extension working weight updated to 115x12 (from 115x8), new goblet best 55x12 x2, plus 35 minutes on the treadmill; side planks not done. The 2026-12-07 seated leg curl setup (60x16, 70x12, 80x15) is tracked as a separate baseline and is not compared with the 45x5 seated curl working weight. The 2026-12-07 glute-focused leg press 115x12 does not lower the 320x12 glute-focused baseline.",
+  "notes": "Working weights start empty. After each session, log actual loads, reps, and RPE, then update the matching working_weights entry. Add a personal_records object when a reported set is a best-to-date for that lift and rep range. Do not invent loads. Mesocycle 1 started Monday, November 30, 2026 in America/Phoenix (Week 1, in progress). Split: Mon quad squat, Tue upper push, Wed posterior hinge, Thu back/pull, Fri full lower and core. TrainHeroic history imported 2026-11-25 (729 logged sessions, 2022-01-03 to 2026-11-26). Use imported working weights as Week 1 starting references and adjust to the prescribed RPE. Logged 2026-11-28 Saturday preview (lifting + cardio) before the mesocycle start date. Logged 2026-11-30 Week 1 Monday (quad-focused lower; back squat swapped to heels-elevated goblet squat) and 2026-12-01 Week 1 Tuesday (upper push; barbell bench swapped to 45\u00b0 incline DB press, plus 20-minute treadmill walk). Logged 2026-12-02 Week 1 Wednesday as a functional full-body session (switched from posterior chain), including a 30-minute treadmill walk and 22 minutes of sauna. Logged 2026-12-03 Week 1 Thursday as a lower-body posterior-chain session (switched from Back & Pull); Romanian deadlift working weight updated to 135x8 (from 135x6), plus 22 minutes of sauna. Logged 2026-12-04 Week 1 Friday as a partial upper-body session (switched from Lower Full & Core); session stopped early because she was not feeling well; triceps pushdown working weight updated to 31x12 (from 31x9); plus a 10-minute walk and 10 minutes on the stair stepper. Do not lower main-lift working weights from variation or stance changes: 320 lb leg press remains the glute-focused baseline (quad-focus low-feet press is a separate lift at 90 lb; the 2026-12-03 135x12 glute-focused leg press is also a separate variation); lying leg curl new setup (40 lb) is tracked separately from the seated curl working weight; 45\u00b0 incline DB press (35 lb DBs) and the 2026-12-04 60\u00b0 DB shoulder press (30 lb DBs) are tracked separately from the 60\u00b0 incline 30x12 working weight; partial or incomplete sets (2026-12-04 chest-supported row at 45 lb, rear pec deck 55 lb half reps) do not set working weights. Logged 2026-12-05 Week 1 Saturday as a full-body session (switched from Optional Cardio), including unassisted pull-ups 9 and 5, 45\u00b0 incline DB press 35x6/8/6, goblet squat 50x15, single-leg RDL 50x12 / leg for 3 sets (working weight updated from 35x8), and a 30-minute treadmill walk. Logged 2026-12-07 Week 2 Monday (quad-focused lower; back squat swapped to goblet squats 55x12 x2 and hack squats): quad-focus leg press baseline raised to 115 lb (115x12, 115x13), leg extension working weight updated to 115x12 (from 115x8), new goblet best 55x12 x2, plus 35 minutes on the treadmill; side planks not done. The 2026-12-07 seated leg curl setup (60x16, 70x12, 80x15) is tracked as a separate baseline and is not compared with the 45x5 seated curl working weight. The 2026-12-07 glute-focused leg press 115x12 does not lower the 320x12 glute-focused baseline. Logged 2026-12-08 Week 2 Tuesday (upper push, shoulders & arms): one incline DB press on a ~75\u00b0 bench 30x10, 35x7, 35x6 (the day\u2019s only incline press; 45\u00b0 skipped by choice), tracked separately from the 60\u00b0 incline DB press 30x12 and the barbell overhead press 65x5; 35x7 is a new heaviest DB shoulder press. Lateral raise 12.5x15 for 2 sets reaches the 15-rep target at 12.5 lb (next target 15 lb). Bent-over DB rear delt raise 12.5x20, DB upright row up to 25x10, DB hammer curl 25x4 x 2, chin-up bodyweight x 6. Triceps pushdown 27.5x12 x 2 does not lower the 31x12 working weight. Plus a 30-minute treadmill walk. Single-leg RDL working weight left at 50x12.",
   "trainheroic_import": {
     "imported_on": "2026-11-25",
     "timezone": "America/Phoenix",
