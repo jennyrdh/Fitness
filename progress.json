@@ -9,8 +9,8 @@
   "start_date": "2026-11-30",
   "preferred_start_date": "2026-11-30",
   "current_week": 3,
-  "current_day": "monday",
-  "last_completed_date": "2026-12-12",
+  "current_day": "tuesday",
+  "last_completed_date": "2026-12-14",
   "schedule": {
     "monday": {
       "id": "lower_quad",
@@ -48,7 +48,7 @@
       "reps": 10,
       "rpe": null,
       "unit": "lb",
-      "notes": "Establish in Week 1 Monday primary. Note if swapped to goblet, hack, or safety-bar squat. Imported from TrainHeroic: Back Squat on 2025-05-29 (0x12, 95x10). Last logged 2025-05-29 \u2014 treat as a starting reference, not a current max. Week 1 Monday (2026-11-30) swapped to heels-elevated goblet squat 50x14 (no pause) and 50x9 (paused). Related 2026-12-03 Sumo Squat 65x10, 65x10 (equipment unconfirmed). Do not lower or replace this 95x10 back-squat reference from those variations. Week 2 Monday (2026-12-07) swapped the back squat for Goblet Squat 55x12, 55x12, a bodyweight heels-elevated goblet squat x15, and hack squats (single-leg sled only x12 x2, double-leg sled only x12). Goblet Squat 55x12 for 2 sets is the new goblet best, above 50x15 (2026-12-05) and 50x14 (2026-11-30). Related 2026-12-05 Saturday full-body goblet squat BWx25, 50x15, 35x20. Do not lower or replace this 95x10 back-squat reference from those variations. Related 2026-12-09 Week 2 Wednesday: Heels-Elevated Back Squat 45x20, 65x20 (65x20 is the heaviest loaded heels-elevated squat in this block) and Barbell Sumo Squat 65x12, 65x5 (set 2 cut short). Neither is used to replace this 95x10 back-squat reference.",
+      "notes": "Establish in Week 1 Monday primary. Note if swapped to goblet, hack, or safety-bar squat. Imported from TrainHeroic: Back Squat on 2025-05-29 (0x12, 95x10). Last logged 2025-05-29 \u2014 treat as a starting reference, not a current max. Week 1 Monday (2026-11-30) swapped to heels-elevated goblet squat 50x14 (no pause) and 50x9 (paused). Related 2026-12-03 Sumo Squat 65x10, 65x10 (equipment unconfirmed). Do not lower or replace this 95x10 back-squat reference from those variations. Week 2 Monday (2026-12-07) swapped the back squat for Goblet Squat 55x12, 55x12, a bodyweight heels-elevated goblet squat x15, and hack squats (single-leg sled only x12 x2, double-leg sled only x12). Goblet Squat 55x12 for 2 sets is the new goblet best, above 50x15 (2026-12-05) and 50x14 (2026-11-30). Related 2026-12-05 Saturday full-body goblet squat BWx25, 50x15, 35x20. Do not lower or replace this 95x10 back-squat reference from those variations. Related 2026-12-09 Week 2 Wednesday: Heels-Elevated Back Squat 45x20, 65x20 (65x20 is the heaviest loaded heels-elevated squat in this block) and Barbell Sumo Squat 65x12, 65x5 (set 2 cut short). Neither is used to replace this 95x10 back-squat reference. Related 2026-12-14 Week 3 Monday (Lower Body \u2014 Quad-Focused Strength): the back squat was not performed; squat work was Heels-Elevated Goblet Squat bodyweight x 20, then 50x20 for 3 sets (new rep best at 50 lb, above 50x15 on 2026-12-05; 55x12 on 2026-12-07 remains the heaviest goblet), a bodyweight heels-elevated squat x 20, and Jump Squat bodyweight x 20. None of these is used to replace this 95x10 back-squat reference.",
       "source_exercise": "Back Squat",
       "source_date": "2025-05-29",
       "source_workout": "Lower 2: Green legs & ham \ud83e\udd5a",
@@ -64,6 +64,30 @@
         "e1rm_lb": 126.7
       },
       "related_lifts": [
+        {
+          "date": "2026-12-14",
+          "exercise": "Heels-Elevated Goblet Squat",
+          "notes": "Week 3 Monday Lower Body \u2014 Quad-Focused Strength, back squat slot. Bodyweight x 20 first set, then 50x20 for 3 sets (the third 50x20 set, numbered set 4 in the log because the bodyweight set was set 1, was logged in the same minute as the previous set and later confirmed as a separate set). 50x20 for 3 sets is a new rep best at 50 lb, above 50x15 (2026-12-05). The goblet best by weight remains 55x12 (2026-12-07). Not used to replace the 95x10 back-squat reference.",
+          "reps": 20,
+          "sets": "BWx20, 50x20, 50x20, 50x20",
+          "weight_lb": 50
+        },
+        {
+          "date": "2026-12-14",
+          "exercise": "Heels-Elevated Squat",
+          "notes": "Week 3 Monday Lower Body \u2014 Quad-Focused Strength. Bodyweight; goblet position not stated; one set. Not used to replace the 95x10 back-squat reference.",
+          "reps": 20,
+          "sets": "BWx20",
+          "weight_lb": 0
+        },
+        {
+          "date": "2026-12-14",
+          "exercise": "Jump Squat",
+          "notes": "Week 3 Monday Lower Body \u2014 Quad-Focused Strength. Load not given; bodyweight assumed; one set. Not used to replace the 95x10 back-squat reference.",
+          "reps": 20,
+          "sets": "BWx20",
+          "weight_lb": 0
+        },
         {
           "date": "2026-12-09",
           "exercise": "Heels-Elevated Back Squat",
@@ -224,15 +248,15 @@
     },
     "leg_extension": {
       "name": "Leg Extension",
-      "weight_lb": 115,
-      "reps": 12,
+      "weight_lb": 120,
+      "reps": 13,
       "rpe": null,
       "unit": "lb",
-      "notes": "Monday accessory. Imported from TrainHeroic: Leg Extensions on 2026-11-23 (115x8, 115x8). Latest related session on 2026-11-30: drop sets 100x12 \u2192 85x4 \u2192 70x4 and 100x12 \u2192 85x5 \u2192 70x6. Do not lower the 115x8 working weight from those drop sets. Updated from 2026-12-07 Leg Extension (115x12, 115x12, slow tempo) on Week 2 Monday. Working weight is now 115x12, up from 115x8. The all-time best remains 170x9 on 2025-09-22.",
+      "notes": "Monday accessory. Imported from TrainHeroic: Leg Extensions on 2026-11-23 (115x8, 115x8). Latest related session on 2026-11-30: drop sets 100x12 \u2192 85x4 \u2192 70x4 and 100x12 \u2192 85x5 \u2192 70x6. Do not lower the 115x8 working weight from those drop sets. Updated from 2026-12-07 Leg Extension (115x12, 115x12, slow tempo) on Week 2 Monday. Working weight is now 115x12, up from 115x8. The all-time best remains 170x9 on 2025-09-22. Updated from 2026-12-14 Leg Extension (110x15, 120x13 with a pause at the end) on Week 3 Monday (Lower Body \u2014 Quad-Focused Strength). Working weight is now 120x13, up from 115x12. The all-time best remains 170x9 on 2025-09-22.",
       "source_exercise": "Leg Extension",
-      "source_date": "2026-12-07",
-      "source_workout": "Week 2 Monday \u2014 Lower Body \u2014 Quad-Focused Strength",
-      "source_sets": "115x12, 115x12",
+      "source_date": "2026-12-14",
+      "source_workout": "Week 3 Monday \u2014 Lower Body \u2014 Quad-Focused Strength",
+      "source_sets": "110x15, 120x13 (pause at end)",
       "selection": "latest",
       "best_set": {
         "date": "2025-09-22",
@@ -260,7 +284,7 @@
       "reps": 5,
       "rpe": null,
       "unit": "lb",
-      "notes": "Used Monday (lighter) and Wednesday (main hamstring accessory). Note seated vs lying. Imported from TrainHeroic: SL Seated Ham Curl on 2026-11-26 (25x8, 40x5, 45x5). Latest related session on 2026-11-30: Lying Leg Curl (new setup) 40x8, 40x9. Do not lower the 45x5 seated working weight from this new lying setup. Latest related session on 2026-12-07: Seated Leg Curl (Dec 7 setup) 60x16, 70x12, 80x15. That setup looks different from the prior seated curl, so it is tracked as a separate baseline and is not compared with, and does not replace, the 45x5 seated curl working weight.",
+      "notes": "Used Monday (lighter) and Wednesday (main hamstring accessory). Note seated vs lying. Imported from TrainHeroic: SL Seated Ham Curl on 2026-11-26 (25x8, 40x5, 45x5). Latest related session on 2026-11-30: Lying Leg Curl (new setup) 40x8, 40x9. Do not lower the 45x5 seated working weight from this new lying setup. Latest related session on 2026-12-07: Seated Leg Curl (Dec 7 setup) 60x16, 70x12, 80x15. That setup looks different from the prior seated curl, so it is tracked as a separate baseline and is not compared with, and does not replace, the 45x5 seated curl working weight. Related 2026-12-14 Week 3 Monday (Lower Body \u2014 Quad-Focused Strength): Seated Leg Curl 70x14 slow tempo, 80x13 with a long pause at the end (setup vs the Dec 7 setup not stated). Not used to replace this 45x5 seated curl working weight.",
       "source_exercise": "SL Seated Ham Curl",
       "source_date": "2026-11-26",
       "source_workout": "Lower 2: Hot off the leg press \ud83d\udcf0",
@@ -285,6 +309,14 @@
         "e1rm_lb": 98.7
       },
       "related_lifts": [
+        {
+          "date": "2026-12-14",
+          "exercise": "Seated Leg Curl",
+          "notes": "Week 3 Monday Lower Body \u2014 Quad-Focused Strength. 70x14 slow tempo, then 80x13 with a long pause at the end. Whether the setup matched the Dec 7 setup was not stated. Not used to replace the 45x5 seated curl working weight.",
+          "reps": 14,
+          "sets": "70x14 slow, 80x13 long pause at end",
+          "weight_lb": 70
+        },
         {
           "date": "2026-12-07",
           "exercise": "Seated Leg Curl (Dec 7 setup)",
@@ -857,7 +889,7 @@
       "reps": 12,
       "rpe": null,
       "unit": "lb",
-      "notes": "Wednesday accessory. Load per side, and which variation. Imported from TrainHeroic: FFE Reverse Lunge on 2026-11-23 (45x12, 65x12). Latest related sessions: 2026-12-02 Reverse Lunge to Curl to Press 15 lb DBs x 6 / leg for 3 sets; 2026-12-03 box Step-Up bodyweight x 12 / leg (1 set) and Glute Step-Up 30x8 / leg, bodyweight x 12 / leg (set 2 per leg assumed). Related 2026-11-30 Walking Lunges 20 lb DBs x 18 / leg for 3 sets. None of these were used to replace the 65x12 FFE reverse-lunge working weight. Related 2026-12-07 Walking Lunges 22.5 lb DBs x 10, 12, 12, 12 / leg (per leg confirmed for the first two sets), then bodyweight x 24 slow (per leg vs total unconfirmed). Related 2026-12-05 Single-Leg \u201cFlying\u201d Lunge drop sets 50 lb DB x 8 then bodyweight x 7 / leg for 2 sets (exercise unconfirmed; possibly Bulgarian split squat). None of these were used to replace the 65x12 FFE reverse-lunge working weight. Related 2026-12-09 Week 2 Wednesday: Glute Step-Up bodyweight x 10 / leg, bodyweight x 12 / leg (2 sets). Not used to replace the 65x12 FFE reverse-lunge working weight. Related 2026-12-10 Week 2 Thursday functional full-body day: Reverse Lunge to Curl 15x8 / leg (set 1, without the press), then Reverse Lunge to Curl to Press 15x8 / leg for 2 sets (per leg assumed); 15x8 / leg beats the 2026-12-02 15x6 / leg sets. Not used to replace this 65x12 FFE reverse-lunge working weight.",
+      "notes": "Wednesday accessory. Load per side, and which variation. Imported from TrainHeroic: FFE Reverse Lunge on 2026-11-23 (45x12, 65x12). Latest related sessions: 2026-12-02 Reverse Lunge to Curl to Press 15 lb DBs x 6 / leg for 3 sets; 2026-12-03 box Step-Up bodyweight x 12 / leg (1 set) and Glute Step-Up 30x8 / leg, bodyweight x 12 / leg (set 2 per leg assumed). Related 2026-11-30 Walking Lunges 20 lb DBs x 18 / leg for 3 sets. None of these were used to replace the 65x12 FFE reverse-lunge working weight. Related 2026-12-07 Walking Lunges 22.5 lb DBs x 10, 12, 12, 12 / leg (per leg confirmed for the first two sets), then bodyweight x 24 slow (per leg vs total unconfirmed). Related 2026-12-05 Single-Leg \u201cFlying\u201d Lunge drop sets 50 lb DB x 8 then bodyweight x 7 / leg for 2 sets (exercise unconfirmed; possibly Bulgarian split squat). None of these were used to replace the 65x12 FFE reverse-lunge working weight. Related 2026-12-09 Week 2 Wednesday: Glute Step-Up bodyweight x 10 / leg, bodyweight x 12 / leg (2 sets). Not used to replace the 65x12 FFE reverse-lunge working weight. Related 2026-12-10 Week 2 Thursday functional full-body day: Reverse Lunge to Curl 15x8 / leg (set 1, without the press), then Reverse Lunge to Curl to Press 15x8 / leg for 2 sets (per leg assumed); 15x8 / leg beats the 2026-12-02 15x6 / leg sets. Not used to replace this 65x12 FFE reverse-lunge working weight. Related 2026-12-14 Week 3 Monday: Walking Lunges 40 lb barbell x 12 / leg for 6 sets (sets 5\u20136 confirmed as barbell), and Single-Leg \u201cFlying\u201d Lunge 30 lb DB x 8 / leg. Not used to replace this 65x12 FFE reverse-lunge working weight.",
       "source_exercise": "FFE Reverse Lunge",
       "source_date": "2026-11-23",
       "source_workout": "Lower 1: No free lunge \ud83d\udcb5",
@@ -873,6 +905,22 @@
         "e1rm_lb": 102.0
       },
       "related_lifts": [
+        {
+          "date": "2026-12-14",
+          "exercise": "Walking Lunges",
+          "notes": "40 lb barbell, 12 per leg for 6 sets (per leg assumed). Sets 3\u20134 exercise not named, assumed walking lunges from the previous entry. Sets 5\u20136 were first logged as a 40 lb dumbbell, later confirmed as a 40 lb barbell. Done first on Week 3 Monday. Not used to replace the 65x12 FFE reverse-lunge working weight.",
+          "reps": 12,
+          "sets": "40x12 / leg, 40x12 / leg, 40x12 / leg, 40x12 / leg, 40x12 / leg, 40x12 / leg",
+          "weight_lb": 40
+        },
+        {
+          "date": "2026-12-14",
+          "exercise": "Single-Leg \u201cFlying\u201d Lunge",
+          "notes": "Week 3 Monday Lower Body \u2014 Quad-Focused Strength. 30 lb DB x 8 / leg, one set; exercise logged as said. Not used to replace the 65x12 FFE reverse-lunge working weight.",
+          "reps": 8,
+          "sets": "30x8 / leg",
+          "weight_lb": 30
+        },
         {
           "date": "2026-12-10",
           "exercise": "Reverse Lunge to Curl to Press",
@@ -1335,7 +1383,7 @@
       "reps": 20,
       "rpe": null,
       "unit": "lb",
-      "notes": "Establish in Week 1 Friday primary. Note front squat vs goblet or safety-bar swap. Updated from 2026-11-28 Heels-Elevated Squats (BW x20, BW x20, BW x25, 45 lb DB x20). 45x20 is a rep PR at 45 lb versus the prior goblet working set of 45x12 on 2026-08-31. All-time goblet best remains 50x12 on 2026-05-28. Related 2026-11-30 heels-elevated goblet squat 50x14 (no pause) and 50x9 (paused) was a Monday back-squat swap and was not used to replace this 45x20 Friday working weight. Related 2026-12-01 heels-elevated squats were bodyweight x25, x25, x25. Related 2026-12-02 Goblet Squat 50x12, 50x12, 50x12 (superset with renegade rows) and 2026-12-03 heels-elevated goblet squat 30x15 were not used to replace this 45x20 working weight. A 2026-12-02 DB Squat to Press (thruster) 20x9, 20x11, 20x12, 25x8 is a combo variation and was also not used to replace it. Related 2026-12-05 Goblet Squat BWx25, 50x15, 35x20 (Saturday full body). Related 2026-12-07 Goblet Squat 55x12, 55x12 (Week 2 Monday back-squat swap) is the new goblet best. Neither was used to replace this 45x20 working weight. Related 2026-12-11 Week 2 Friday (Lower Body \u2014 Full Lower & Core): Heels-Elevated Goblet Squat bodyweight x 25, 45x12, 45x12, 35x12, 35x12. 45x12 is fewer reps at 45 lb than this 45x20 working weight, which stays. Related 2026-12-12 Week 2 Saturday unplanned upper-body session: Heels-Elevated Goblet Squat bodyweight x 100 total reps (set breakdown not recorded). Neither was used to replace this 45x20 working weight.",
+      "notes": "Establish in Week 1 Friday primary. Note front squat vs goblet or safety-bar swap. Updated from 2026-11-28 Heels-Elevated Squats (BW x20, BW x20, BW x25, 45 lb DB x20). 45x20 is a rep PR at 45 lb versus the prior goblet working set of 45x12 on 2026-08-31. All-time goblet best remains 50x12 on 2026-05-28. Related 2026-11-30 heels-elevated goblet squat 50x14 (no pause) and 50x9 (paused) was a Monday back-squat swap and was not used to replace this 45x20 Friday working weight. Related 2026-12-01 heels-elevated squats were bodyweight x25, x25, x25. Related 2026-12-02 Goblet Squat 50x12, 50x12, 50x12 (superset with renegade rows) and 2026-12-03 heels-elevated goblet squat 30x15 were not used to replace this 45x20 working weight. A 2026-12-02 DB Squat to Press (thruster) 20x9, 20x11, 20x12, 25x8 is a combo variation and was also not used to replace it. Related 2026-12-05 Goblet Squat BWx25, 50x15, 35x20 (Saturday full body). Related 2026-12-07 Goblet Squat 55x12, 55x12 (Week 2 Monday back-squat swap) is the new goblet best. Neither was used to replace this 45x20 working weight. Related 2026-12-11 Week 2 Friday (Lower Body \u2014 Full Lower & Core): Heels-Elevated Goblet Squat bodyweight x 25, 45x12, 45x12, 35x12, 35x12. 45x12 is fewer reps at 45 lb than this 45x20 working weight, which stays. Related 2026-12-12 Week 2 Saturday unplanned upper-body session: Heels-Elevated Goblet Squat bodyweight x 100 total reps (set breakdown not recorded). Neither was used to replace this 45x20 working weight. Related 2026-12-14 Week 3 Monday (Lower Body \u2014 Quad-Focused Strength): Heels-Elevated Goblet Squat bodyweight x 20, then 50x20 for 3 sets (new rep best at 50 lb, above 50x15 on 2026-12-05; 55x12 on 2026-12-07 remains the heaviest goblet). Not used to replace this 45x20 working weight.",
       "source_exercise": "Heels-Elevated DB Squat",
       "source_date": "2026-11-28",
       "source_workout": "Saturday preview \u2014 lifting + cardio",
@@ -1351,6 +1399,14 @@
         "e1rm_lb": 70.0
       },
       "related_lifts": [
+        {
+          "date": "2026-12-14",
+          "exercise": "Heels-Elevated Goblet Squat",
+          "notes": "Week 3 Monday Lower Body \u2014 Quad-Focused Strength, back squat slot. Bodyweight x 20 first set, then 50x20 for 3 sets (the third 50x20 set, numbered set 4 in the log because the bodyweight set was set 1, was logged in the same minute as the previous set and later confirmed as a separate set). 50x20 for 3 sets is a new rep best at 50 lb, above 50x15 (2026-12-05). The goblet best by weight remains 55x12 (2026-12-07). Not used to replace the Friday 45x20 working weight.",
+          "reps": 20,
+          "sets": "BWx20, 50x20, 50x20, 50x20",
+          "weight_lb": 50
+        },
         {
           "date": "2026-12-11",
           "exercise": "Heels-Elevated Goblet Squat",
@@ -1454,7 +1510,7 @@
       "reps": 12,
       "rpe": null,
       "unit": "lb",
-      "notes": "Friday secondary. Load per hand or total, and which hold. Imported from TrainHeroic: Bulgarian Split Squat on 2026-09-28 (0x10, 35x12). Latest related session on 2026-12-03: bodyweight x 12 / leg for 2 sets (per leg assumed), logged on a Thursday posterior-chain day. Not used to lower the 35x12 working weight. Related 2026-12-09 Week 2 Wednesday: Bulgarian Split Squat bodyweight x 12 / leg, then 35 lb DB x 12 / leg for 2 sets, which matches the 35x12 working weight.",
+      "notes": "Friday secondary. Load per hand or total, and which hold. Imported from TrainHeroic: Bulgarian Split Squat on 2026-09-28 (0x10, 35x12). Latest related session on 2026-12-03: bodyweight x 12 / leg for 2 sets (per leg assumed), logged on a Thursday posterior-chain day. Not used to lower the 35x12 working weight. Related 2026-12-09 Week 2 Wednesday: Bulgarian Split Squat bodyweight x 12 / leg, then 35 lb DB x 12 / leg for 2 sets, which matches the 35x12 working weight. Related 2026-12-14 Week 3 Monday (Lower Body \u2014 Quad-Focused Strength): Bulgarian Split Squat bodyweight x 12 / leg, then 2 sets of bodyweight x 12 / leg with heels elevated (per leg assumed). Bodyweight sets; not used to lower this 35x12 working weight.",
       "source_exercise": "Bulgarian Split Squat",
       "source_date": "2026-09-28",
       "source_workout": "Lower 1: No free lunge \ud83d\udcb5",
@@ -1471,6 +1527,14 @@
       },
       "related_lifts": [
         {
+          "date": "2026-12-14",
+          "exercise": "Bulgarian Split Squat",
+          "notes": "Week 3 Monday Lower Body \u2014 Quad-Focused Strength. Bodyweight x 12 / leg, then 2 sets of bodyweight x 12 / leg with heels elevated (set 3 was logged in the same minute as set 2 and later confirmed as a separate set). Per leg assumed. Not used to lower the 35x12 working weight.",
+          "reps": 12,
+          "sets": "BWx12 / leg, BWx12 / leg heels elevated, BWx12 / leg heels elevated (per leg assumed)",
+          "weight_lb": 0
+        },
+        {
           "date": "2026-12-03",
           "exercise": "Bulgarian Split Squat",
           "notes": "Bodyweight, 2 sets x 12 / leg (per leg assumed). Not used to lower the 35x12 working weight.",
@@ -1486,7 +1550,7 @@
       "reps": 12,
       "rpe": null,
       "unit": "lb",
-      "notes": "Friday hinge-balance accessory. Load per side if unilateral. Imported from TrainHeroic: Single Leg RDL on 2026-09-03 (30x8, 35x8). Latest related session on 2026-12-03: 30 lb DB x 15 / leg and bodyweight x 12 / leg (set 2 per leg assumed). Not used to lower the 35x8 working weight. Updated from 2026-12-05 Single-Leg RDL 50 lb DB x 12 / leg for 3 sets (per leg assumed), logged on a Saturday full-body day. Working weight is now 50x12, up from 35x8. Related 2026-12-10 Week 2 Thursday functional full-body day: Single-Leg RDL 35 lb DB x 10 / leg, then bodyweight x 12 / leg slow tempo (per leg assumed). Lighter variations; not used to lower this 50x12 working weight. A 10:02 set first logged as a single-leg RDL was corrected to a single-leg glute thrust. Related 2026-12-11 Week 2 Friday (Lower Body \u2014 Full Lower & Core): Single-Leg RDL 50 lb DB x 10 / leg, then 50x15 / leg (set 2 per leg assumed). 50x15 / leg is more reps at 50 lb than the 50x12 working weight; recorded as a related lift, working weight left unchanged at 50x12. Also a DB RDL 35 lb DBs x 12 (two-leg assumed, unconfirmed), not used to change this working weight.",
+      "notes": "Friday hinge-balance accessory. Load per side if unilateral. Imported from TrainHeroic: Single Leg RDL on 2026-09-03 (30x8, 35x8). Latest related session on 2026-12-03: 30 lb DB x 15 / leg and bodyweight x 12 / leg (set 2 per leg assumed). Not used to lower the 35x8 working weight. Updated from 2026-12-05 Single-Leg RDL 50 lb DB x 12 / leg for 3 sets (per leg assumed), logged on a Saturday full-body day. Working weight is now 50x12, up from 35x8. Related 2026-12-10 Week 2 Thursday functional full-body day: Single-Leg RDL 35 lb DB x 10 / leg, then bodyweight x 12 / leg slow tempo (per leg assumed). Lighter variations; not used to lower this 50x12 working weight. A 10:02 set first logged as a single-leg RDL was corrected to a single-leg glute thrust. Related 2026-12-11 Week 2 Friday (Lower Body \u2014 Full Lower & Core): Single-Leg RDL 50 lb DB x 10 / leg, then 50x15 / leg (set 2 per leg assumed). 50x15 / leg is more reps at 50 lb than the 50x12 working weight; recorded as a related lift, working weight left unchanged at 50x12. Also a DB RDL 35 lb DBs x 12 (two-leg assumed, unconfirmed), not used to change this working weight. Related 2026-12-14 Week 3 Monday (Lower Body \u2014 Quad-Focused Strength): Single-Leg RDL 30 lb DB x 12 / leg, one set (per leg assumed). Lighter variation; not used to lower this 50x12 working weight.",
       "source_exercise": "Single-Leg RDL",
       "source_date": "2026-12-05",
       "source_workout": "Week 1 Saturday \u2014 Full Body",
@@ -1502,6 +1566,14 @@
         "e1rm_lb": 44.3
       },
       "related_lifts": [
+        {
+          "date": "2026-12-14",
+          "exercise": "Single-Leg RDL",
+          "notes": "Week 3 Monday Lower Body \u2014 Quad-Focused Strength. Single 30 lb DB x 12 / leg, one set (per leg assumed). Lighter than the 50x12 working weight; not used to lower it.",
+          "reps": 12,
+          "sets": "30x12 / leg",
+          "weight_lb": 30
+        },
         {
           "date": "2026-12-11",
           "exercise": "Single-Leg RDL",
@@ -9628,11 +9700,234 @@
       "session_name": "Week 2 Saturday \u2014 Upper Body (unplanned; switched from Optional Cardio & Conditioning), plus walking",
       "source": "live_log",
       "timezone": "America/Phoenix"
+    },
+    {
+      "date": "2026-12-14",
+      "end_time": "10:49",
+      "exercises": [
+        {
+          "name": "Walking Lunges",
+          "sets": [
+            {
+              "notes": "barbell, 12 per leg (per leg assumed)",
+              "reps": 12,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 40
+            },
+            {
+              "notes": "barbell, 12 per leg (per leg assumed)",
+              "reps": 12,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 40
+            },
+            {
+              "notes": "barbell, 12 per leg; exercise not named, assumed walking lunges from the previous entry",
+              "reps": 12,
+              "set": 3,
+              "unit": "lb",
+              "weight_lb": 40
+            },
+            {
+              "notes": "barbell, 12 per leg; exercise not named, assumed walking lunges from the previous entry",
+              "reps": 12,
+              "set": 4,
+              "unit": "lb",
+              "weight_lb": 40
+            },
+            {
+              "notes": "barbell, 12 per leg (per leg assumed); first logged as dumbbell, later confirmed as barbell",
+              "reps": 12,
+              "set": 5,
+              "unit": "lb",
+              "weight_lb": 40
+            },
+            {
+              "notes": "barbell, 12 per leg (per leg assumed); first logged as dumbbell, later confirmed as barbell",
+              "reps": 12,
+              "set": 6,
+              "unit": "lb",
+              "weight_lb": 40
+            }
+          ]
+        },
+        {
+          "name": "Heels-Elevated Goblet Squat",
+          "sets": [
+            {
+              "notes": "bodyweight",
+              "reps": 20,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 0
+            },
+            {
+              "notes": "dumbbell",
+              "reps": 20,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 50
+            },
+            {
+              "notes": "dumbbell",
+              "reps": 20,
+              "set": 3,
+              "unit": "lb",
+              "weight_lb": 50
+            },
+            {
+              "notes": "dumbbell; logged in the same minute as set 3, later confirmed as a separate set",
+              "reps": 20,
+              "set": 4,
+              "unit": "lb",
+              "weight_lb": 50
+            }
+          ]
+        },
+        {
+          "name": "Bulgarian Split Squat",
+          "sets": [
+            {
+              "notes": "bodyweight, 12 per leg (per leg assumed)",
+              "reps": 12,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 0
+            },
+            {
+              "notes": "bodyweight, 12 per leg, heels elevated",
+              "reps": 12,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 0
+            },
+            {
+              "notes": "bodyweight, 12 per leg, heels elevated (per leg assumed); logged in the same minute as set 2, later confirmed as a separate set",
+              "reps": 12,
+              "set": 3,
+              "unit": "lb",
+              "weight_lb": 0
+            }
+          ]
+        },
+        {
+          "name": "Single-Leg RDL",
+          "sets": [
+            {
+              "notes": "single 30 lb dumbbell, 12 per leg (per leg assumed)",
+              "reps": 12,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 30
+            }
+          ]
+        },
+        {
+          "name": "Heels-Elevated Squat",
+          "sets": [
+            {
+              "notes": "bodyweight; goblet position not stated",
+              "reps": 20,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 0
+            }
+          ]
+        },
+        {
+          "name": "Single-Leg \u201cFlying\u201d Lunge",
+          "sets": [
+            {
+              "notes": "dumbbell, 8 per leg; exercise logged as said",
+              "reps": 8,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 30
+            }
+          ]
+        },
+        {
+          "name": "Seated Leg Curl",
+          "sets": [
+            {
+              "notes": "slow tempo; setup vs Dec 7 setup not stated",
+              "reps": 14,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 70
+            },
+            {
+              "notes": "long pause at the end",
+              "reps": 13,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 80
+            }
+          ]
+        },
+        {
+          "name": "Leg Extension",
+          "sets": [
+            {
+              "notes": "top of the 10-15 rep range",
+              "reps": 15,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 110
+            },
+            {
+              "notes": "pause at the end; new leg extension working weight 120x13",
+              "reps": 13,
+              "set": 2,
+              "unit": "lb",
+              "weight_lb": 120
+            }
+          ]
+        },
+        {
+          "name": "Jump Squat",
+          "sets": [
+            {
+              "notes": "load not given, bodyweight assumed",
+              "reps": 20,
+              "set": 1,
+              "unit": "lb",
+              "weight_lb": 0
+            }
+          ]
+        },
+        {
+          "name": "Treadmill",
+          "sets": [
+            {
+              "duration_min": 30,
+              "notes": "cardio; time of day not recorded; speed/incline not recorded",
+              "set": 1
+            }
+          ]
+        },
+        {
+          "name": "Sauna",
+          "sets": [
+            {
+              "duration_min": 20,
+              "notes": "recovery; time of day not recorded",
+              "set": 1
+            }
+          ]
+        }
+      ],
+      "log": "logs/2026-12-14.md",
+      "session_name": "Week 3 Monday \u2014 Lower Body \u2014 Quad-Focused Strength (back squat, leg press, standing calf raise and side plank not performed), plus cardio and recovery",
+      "source": "live_log",
+      "start_time": "09:28",
+      "timezone": "America/Phoenix"
     }
   ],
   "weekly_reviews": [],
   "missed_sessions": [],
-  "notes": "Working weights start empty. After each session, log actual loads, reps, and RPE, then update the matching working_weights entry. Add a personal_records object when a reported set is a best-to-date for that lift and rep range. Do not invent loads. Mesocycle 1 started Monday, November 30, 2026 in America/Phoenix (Week 1, in progress). Split: Mon quad squat, Tue upper push, Wed posterior hinge, Thu back/pull, Fri full lower and core. TrainHeroic history imported 2026-11-25 (729 logged sessions, 2022-01-03 to 2026-11-26). Use imported working weights as Week 1 starting references and adjust to the prescribed RPE. Logged 2026-11-28 Saturday preview (lifting + cardio) before the mesocycle start date. Logged 2026-11-30 Week 1 Monday (quad-focused lower; back squat swapped to heels-elevated goblet squat) and 2026-12-01 Week 1 Tuesday (upper push; barbell bench swapped to 45\u00b0 incline DB press, plus 20-minute treadmill walk). Logged 2026-12-02 Week 1 Wednesday as a functional full-body session (switched from posterior chain), including a 30-minute treadmill walk and 22 minutes of sauna. Logged 2026-12-03 Week 1 Thursday as a lower-body posterior-chain session (switched from Back & Pull); Romanian deadlift working weight updated to 135x8 (from 135x6), plus 22 minutes of sauna. Logged 2026-12-04 Week 1 Friday as a partial upper-body session (switched from Lower Full & Core); session stopped early because she was not feeling well; triceps pushdown working weight updated to 31x12 (from 31x9); plus a 10-minute walk and 10 minutes on the stair stepper. Do not lower main-lift working weights from variation or stance changes: 320 lb leg press remains the glute-focused baseline (quad-focus low-feet press is a separate lift at 90 lb; the 2026-12-03 135x12 glute-focused leg press is also a separate variation); lying leg curl new setup (40 lb) is tracked separately from the seated curl working weight; 45\u00b0 incline DB press (35 lb DBs) and the 2026-12-04 60\u00b0 DB shoulder press (30 lb DBs) are tracked separately from the 60\u00b0 incline 30x12 working weight; partial or incomplete sets (2026-12-04 chest-supported row at 45 lb, rear pec deck 55 lb half reps) do not set working weights. Logged 2026-12-05 Week 1 Saturday as a full-body session (switched from Optional Cardio), including unassisted pull-ups 9 and 5, 45\u00b0 incline DB press 35x6/8/6, goblet squat 50x15, single-leg RDL 50x12 / leg for 3 sets (working weight updated from 35x8), and a 30-minute treadmill walk. Logged 2026-12-07 Week 2 Monday (quad-focused lower; back squat swapped to goblet squats 55x12 x2 and hack squats): quad-focus leg press baseline raised to 115 lb (115x12, 115x13), leg extension working weight updated to 115x12 (from 115x8), new goblet best 55x12 x2, plus 35 minutes on the treadmill; side planks not done. The 2026-12-07 seated leg curl setup (60x16, 70x12, 80x15) is tracked as a separate baseline and is not compared with the 45x5 seated curl working weight. The 2026-12-07 glute-focused leg press 115x12 does not lower the 320x12 glute-focused baseline. Logged 2026-12-08 Week 2 Tuesday (upper push, shoulders & arms): one incline DB press on a ~75\u00b0 bench 30x10, 35x7, 35x6 (the day\u2019s only incline press; 45\u00b0 skipped by choice), tracked separately from the 60\u00b0 incline DB press 30x12 and the barbell overhead press 65x5; 35x7 is a new heaviest DB shoulder press. Lateral raise 12.5x15 for 2 sets reaches the 15-rep target at 12.5 lb (next target 15 lb). Bent-over DB rear delt raise 12.5x20, DB upright row up to 25x10, DB hammer curl 25x4 x 2, chin-up bodyweight x 6. Triceps pushdown 27.5x12 x 2 does not lower the 31x12 working weight. Plus a 30-minute treadmill walk. Single-leg RDL working weight left at 50x12. Logged 2026-12-09 Week 2 Wednesday (lower posterior chain / glutes & hamstrings): RDL bodyweight x 12 warm-up, then 135x8, 7, 6, 7 (all 4 prescribed working sets at 135 lb; working weight stays 135x8). Glute step-ups bodyweight x 10, 12 / leg; heels-elevated back squat 45x20, 65x20 (heaviest loaded heels-elevated squat in this block, recorded as a related lift); barbell sumo squat 65x12, 65x5 (set 2 cut short); single-leg glute thrust 35 lb DB x 10 / leg, 12 / leg; Bulgarian split squat bodyweight x 12 / leg, 35x12 / leg x 2; heels-elevated squat bodyweight x 30; frog pump 15 lb DB x 15, 15 + 15 pulses (recorded as a related lift); 45\u00b0 back extension bodyweight x 30 x 2; calf raise bodyweight x 40. Barbell hip thrust, leg curl, Pallof press and the optional hollow hold were not done. Plus 30 minutes on the treadmill and 20 minutes of sauna. No working weights were changed; single-leg RDL stays 50x12. Logged 2026-12-10 Week 2 Thursday as a functional full-body session (switched from Back & Pull): DB squat to press 20x12 x 3; renegade row 20x9, 10, 10 / side (20x10 / side beats 20x8 / side from 2026-12-02); barbell upright row 45x7, 7, 8, 8; DB RDL to bent-over row 35x10, 12, 12 (35x12 beats the 2026-12-02 combo baseline of 35x10); reverse lunge to curl 15x8 / leg, then reverse lunge to curl to press 15x8 / leg x 2 (beats 15x6 / leg from 2026-12-02); elbow-led lateral raise 15x12, 15x15, 20x9 (15x15 reaches the 15 lb target; 20x9 heaviest lateral raise of this block); single-leg RDL 35 lb DB x 10 / leg, bodyweight x 12 / leg slow; biceps curl into triceps kickback 15x10 + 10 x 2; single-leg glute thrust 35 lb DB x 10 / leg (pause hold), 35x10 / leg; push-up to renegade plank bodyweight x 6; triceps push-up bodyweight x 12; unassisted pull-up bodyweight x 5. Plus 24 minutes on the treadmill and 15 minutes of sauna. No working weights were changed; lateral raise stays 12.5x12 and single-leg RDL stays 50x12. Logged 2026-12-11 Week 2 Friday (Lower Body \u2014 Full Lower & Core): heels-elevated goblet squat bodyweight x 25, 45x12, 45x12, 35x12, 35x12; Bulgarian split squat bodyweight x 10 / leg, 35x10 / leg, 35x12 / leg x 2 (matches the 35x12 working weight); single-leg RDL 50 lb DB x 10 / leg, 50x15 / leg (more reps at 50 lb; recorded as a related lift; working weight stays 50x12); DB RDL 35 lb DBs x 12 (two-leg assumed, unconfirmed); seated calf raise 45x15, 70x12, 70x12 (set 2 assumed seated calf raise, unconfirmed; seated calf raise working weight set to 70x12 as its first baseline); standing clamshell 25 lb plate x 15 (per side not specified); decline bench sit-up bodyweight x 15 (bodyweight assumed). Pallof press, hollow hold and the optional side plank were not logged. No cardio logged. Logged 2026-12-12 Week 2 Saturday as an unplanned upper-body session (switched from Optional Cardio & Conditioning), reported after the session with many weights and reps not recorded: lateral raise, bent-over rear delt fly, 60\u00b0 shoulder press and triceps extension (done; weight, sets and reps not recorded); chin-up bodyweight x 5 (one set); skull crusher 30 lb barbell, 2-3 sets (reps not recorded); good morning 30 lb barbell x 1 set (reps not recorded); heels-elevated goblet squat bodyweight x 100 total reps; straight-arm pulldown ~30 lb x 3 sets (approximate, reps not recorded; does not change the 27.5x10 working weight); cable front raise 1 set (weight and reps not recorded). Plus about 15 minutes of walking. No working weights were changed.",
+  "notes": "Working weights start empty. After each session, log actual loads, reps, and RPE, then update the matching working_weights entry. Add a personal_records object when a reported set is a best-to-date for that lift and rep range. Do not invent loads. Mesocycle 1 started Monday, November 30, 2026 in America/Phoenix (Week 1, in progress). Split: Mon quad squat, Tue upper push, Wed posterior hinge, Thu back/pull, Fri full lower and core. TrainHeroic history imported 2026-11-25 (729 logged sessions, 2022-01-03 to 2026-11-26). Use imported working weights as Week 1 starting references and adjust to the prescribed RPE. Logged 2026-11-28 Saturday preview (lifting + cardio) before the mesocycle start date. Logged 2026-11-30 Week 1 Monday (quad-focused lower; back squat swapped to heels-elevated goblet squat) and 2026-12-01 Week 1 Tuesday (upper push; barbell bench swapped to 45\u00b0 incline DB press, plus 20-minute treadmill walk). Logged 2026-12-02 Week 1 Wednesday as a functional full-body session (switched from posterior chain), including a 30-minute treadmill walk and 22 minutes of sauna. Logged 2026-12-03 Week 1 Thursday as a lower-body posterior-chain session (switched from Back & Pull); Romanian deadlift working weight updated to 135x8 (from 135x6), plus 22 minutes of sauna. Logged 2026-12-04 Week 1 Friday as a partial upper-body session (switched from Lower Full & Core); session stopped early because she was not feeling well; triceps pushdown working weight updated to 31x12 (from 31x9); plus a 10-minute walk and 10 minutes on the stair stepper. Do not lower main-lift working weights from variation or stance changes: 320 lb leg press remains the glute-focused baseline (quad-focus low-feet press is a separate lift at 90 lb; the 2026-12-03 135x12 glute-focused leg press is also a separate variation); lying leg curl new setup (40 lb) is tracked separately from the seated curl working weight; 45\u00b0 incline DB press (35 lb DBs) and the 2026-12-04 60\u00b0 DB shoulder press (30 lb DBs) are tracked separately from the 60\u00b0 incline 30x12 working weight; partial or incomplete sets (2026-12-04 chest-supported row at 45 lb, rear pec deck 55 lb half reps) do not set working weights. Logged 2026-12-05 Week 1 Saturday as a full-body session (switched from Optional Cardio), including unassisted pull-ups 9 and 5, 45\u00b0 incline DB press 35x6/8/6, goblet squat 50x15, single-leg RDL 50x12 / leg for 3 sets (working weight updated from 35x8), and a 30-minute treadmill walk. Logged 2026-12-07 Week 2 Monday (quad-focused lower; back squat swapped to goblet squats 55x12 x2 and hack squats): quad-focus leg press baseline raised to 115 lb (115x12, 115x13), leg extension working weight updated to 115x12 (from 115x8), new goblet best 55x12 x2, plus 35 minutes on the treadmill; side planks not done. The 2026-12-07 seated leg curl setup (60x16, 70x12, 80x15) is tracked as a separate baseline and is not compared with the 45x5 seated curl working weight. The 2026-12-07 glute-focused leg press 115x12 does not lower the 320x12 glute-focused baseline. Logged 2026-12-08 Week 2 Tuesday (upper push, shoulders & arms): one incline DB press on a ~75\u00b0 bench 30x10, 35x7, 35x6 (the day\u2019s only incline press; 45\u00b0 skipped by choice), tracked separately from the 60\u00b0 incline DB press 30x12 and the barbell overhead press 65x5; 35x7 is a new heaviest DB shoulder press. Lateral raise 12.5x15 for 2 sets reaches the 15-rep target at 12.5 lb (next target 15 lb). Bent-over DB rear delt raise 12.5x20, DB upright row up to 25x10, DB hammer curl 25x4 x 2, chin-up bodyweight x 6. Triceps pushdown 27.5x12 x 2 does not lower the 31x12 working weight. Plus a 30-minute treadmill walk. Single-leg RDL working weight left at 50x12. Logged 2026-12-09 Week 2 Wednesday (lower posterior chain / glutes & hamstrings): RDL bodyweight x 12 warm-up, then 135x8, 7, 6, 7 (all 4 prescribed working sets at 135 lb; working weight stays 135x8). Glute step-ups bodyweight x 10, 12 / leg; heels-elevated back squat 45x20, 65x20 (heaviest loaded heels-elevated squat in this block, recorded as a related lift); barbell sumo squat 65x12, 65x5 (set 2 cut short); single-leg glute thrust 35 lb DB x 10 / leg, 12 / leg; Bulgarian split squat bodyweight x 12 / leg, 35x12 / leg x 2; heels-elevated squat bodyweight x 30; frog pump 15 lb DB x 15, 15 + 15 pulses (recorded as a related lift); 45\u00b0 back extension bodyweight x 30 x 2; calf raise bodyweight x 40. Barbell hip thrust, leg curl, Pallof press and the optional hollow hold were not done. Plus 30 minutes on the treadmill and 20 minutes of sauna. No working weights were changed; single-leg RDL stays 50x12. Logged 2026-12-10 Week 2 Thursday as a functional full-body session (switched from Back & Pull): DB squat to press 20x12 x 3; renegade row 20x9, 10, 10 / side (20x10 / side beats 20x8 / side from 2026-12-02); barbell upright row 45x7, 7, 8, 8; DB RDL to bent-over row 35x10, 12, 12 (35x12 beats the 2026-12-02 combo baseline of 35x10); reverse lunge to curl 15x8 / leg, then reverse lunge to curl to press 15x8 / leg x 2 (beats 15x6 / leg from 2026-12-02); elbow-led lateral raise 15x12, 15x15, 20x9 (15x15 reaches the 15 lb target; 20x9 heaviest lateral raise of this block); single-leg RDL 35 lb DB x 10 / leg, bodyweight x 12 / leg slow; biceps curl into triceps kickback 15x10 + 10 x 2; single-leg glute thrust 35 lb DB x 10 / leg (pause hold), 35x10 / leg; push-up to renegade plank bodyweight x 6; triceps push-up bodyweight x 12; unassisted pull-up bodyweight x 5. Plus 24 minutes on the treadmill and 15 minutes of sauna. No working weights were changed; lateral raise stays 12.5x12 and single-leg RDL stays 50x12. Logged 2026-12-11 Week 2 Friday (Lower Body \u2014 Full Lower & Core): heels-elevated goblet squat bodyweight x 25, 45x12, 45x12, 35x12, 35x12; Bulgarian split squat bodyweight x 10 / leg, 35x10 / leg, 35x12 / leg x 2 (matches the 35x12 working weight); single-leg RDL 50 lb DB x 10 / leg, 50x15 / leg (more reps at 50 lb; recorded as a related lift; working weight stays 50x12); DB RDL 35 lb DBs x 12 (two-leg assumed, unconfirmed); seated calf raise 45x15, 70x12, 70x12 (set 2 assumed seated calf raise, unconfirmed; seated calf raise working weight set to 70x12 as its first baseline); standing clamshell 25 lb plate x 15 (per side not specified); decline bench sit-up bodyweight x 15 (bodyweight assumed). Pallof press, hollow hold and the optional side plank were not logged. No cardio logged. Logged 2026-12-12 Week 2 Saturday as an unplanned upper-body session (switched from Optional Cardio & Conditioning), reported after the session with many weights and reps not recorded: lateral raise, bent-over rear delt fly, 60\u00b0 shoulder press and triceps extension (done; weight, sets and reps not recorded); chin-up bodyweight x 5 (one set); skull crusher 30 lb barbell, 2-3 sets (reps not recorded); good morning 30 lb barbell x 1 set (reps not recorded); heels-elevated goblet squat bodyweight x 100 total reps; straight-arm pulldown ~30 lb x 3 sets (approximate, reps not recorded; does not change the 27.5x10 working weight); cable front raise 1 set (weight and reps not recorded). Plus about 15 minutes of walking. No working weights were changed. Logged 2026-12-14 Week 3 Monday (Lower Body \u2014 Quad-Focused Strength), plus 30 minutes on the treadmill and 20 minutes of sauna (time of day, speed and incline not recorded): walking lunges 40 lb barbell x 12 / leg for 6 sets; heels-elevated goblet squat bodyweight x 20, then 50x20 for 3 sets (new rep best at 50 lb, above 50x15 on 2026-12-05; 55x12 on 2026-12-07 remains the heaviest goblet); Bulgarian split squat bodyweight x 12 / leg, then 2 sets of bodyweight x 12 / leg with heels elevated; single-leg RDL 30 lb DB x 12 / leg; bodyweight heels-elevated squat x 20; single-leg \u201cflying\u201d lunge 30 lb DB x 8 / leg; seated leg curl 70x14 slow tempo, 80x13 long pause at the end (setup vs Dec 7 setup not stated); leg extension 110x15, 120x13 pause at the end (working weight updated to 120x13, up from 115x12; all-time best remains 170x9); jump squat bodyweight x 20. Back squat, leg press, standing calf raise and side plank were not performed. No other working weights were changed.",
   "trainheroic_import": {
     "imported_on": "2026-11-25",
     "timezone": "America/Phoenix",
